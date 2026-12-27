@@ -27,7 +27,7 @@ async function mountPoseCard() {
     props: {
       poseId: 'bridge',
       poseName: 'Bridge',
-      imagePath: '/posesBasic/bridge.jpg',
+      imagePath: '/poses/bridge.webp',
     },
     global: {
       plugins: [router, i18n],
@@ -42,7 +42,7 @@ describe('PoseCard.vue', () => {
     const { wrapper } = await mountPoseCard();
 
     expect(wrapper.text()).toContain('Bridge');
-    expect(wrapper.get('img').attributes('src')).toBe('/posesBasic/bridge.jpg');
+    expect(wrapper.get('img').attributes('src')).toBe('/poses/bridge.webp');
     expect(wrapper.get('img').attributes('alt')).toBe('Bridge');
   });
 

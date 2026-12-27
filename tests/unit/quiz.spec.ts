@@ -10,10 +10,10 @@ import {
 import type { Pose } from '@/types/pose';
 
 const poses: Pose[] = [
-  { id: 'warrior-2', sanskrit_name: 'Virabhadrasana II', image_name: 'warrior_2.jpg', category: 'standing', difficulty: 'beginner', sides: true, defaultHoldSeconds: 30, related: ['warrior-1'] },
-  { id: 'warrior-1', sanskrit_name: 'Virabhadrasana I', image_name: 'warrior_1.jpg', category: 'standing', difficulty: 'beginner', sides: true, defaultHoldSeconds: 30, related: ['warrior-2'] },
-  { id: 'tree', sanskrit_name: 'Vrksasana', image_name: 'tree.jpg', category: 'balance', difficulty: 'beginner', sides: true, defaultHoldSeconds: 30, related: ['mountain'] },
-  { id: 'mountain', sanskrit_name: 'Tadasana', image_name: 'mountain.jpg', category: 'standing', difficulty: 'beginner', sides: false, defaultHoldSeconds: 30, related: ['tree'] },
+  { id: 'warrior-2', sanskrit_name: 'Virabhadrasana II', image_name: 'warrior-2.webp', category: 'standing', difficulty: 'beginner', sides: true, defaultHoldSeconds: 30, related: ['warrior-1'] },
+  { id: 'warrior-1', sanskrit_name: 'Virabhadrasana I', image_name: 'warrior-1.webp', category: 'standing', difficulty: 'beginner', sides: true, defaultHoldSeconds: 30, related: ['warrior-2'] },
+  { id: 'tree', sanskrit_name: 'Vrksasana', image_name: 'tree.webp', category: 'balance', difficulty: 'beginner', sides: true, defaultHoldSeconds: 30, related: ['mountain'] },
+  { id: 'mountain', sanskrit_name: 'Tadasana', image_name: 'mountain.webp', category: 'standing', difficulty: 'beginner', sides: false, defaultHoldSeconds: 30, related: ['tree'] },
 ];
 
 describe('quiz scoring', () => {

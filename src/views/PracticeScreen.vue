@@ -87,7 +87,13 @@ locale.value;
   margin-top: 8px;
 }
 
+ion-thumbnail {
+  --border-radius: 12px;
+  background: var(--yogalate-illustration-surface);
+}
+
 ion-thumbnail img {
   object-fit: contain;
+  background: var(--yogalate-illustration-surface);
 }
 </style>
