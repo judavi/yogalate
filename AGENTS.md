@@ -4,18 +4,19 @@ Instructions for coding agents working in this repository.
 
 ## Project
 
-YogaFlow (`yogalate`) is a mobile-first yoga pose study app. Learners flip through pose cards, guess English names from Sanskrit prompts, and browse a pose library.
+Yogalate (`yogalate`) is a mobile-first yoga pose study app. Learners browse a pose library, listen to guided practice, and quiz themselves on Sanskrit names in English or Spanish.
 
-- Display name: **Yoga Flow**
+- Display name: **Yogalate**
 - npm package: `yogalate`
 - iOS bundle ID: `com.yogaflow.app`
-- Capacitor app name / scheme: `YogaFlow`
+- Capacitor app name / scheme: `Yogalate`
 - License: GPL-3.0
 
 ## Tech stack
 
 - **UI:** Vue 3 + Ionic Vue 8 + Vue Router
 - **Language:** TypeScript (strict)
+- **i18n:** vue-i18n (English and Spanish)
 - **Bundler:** Vite 5 with `@vitejs/plugin-legacy`
 - **Native shell:** Capacitor 7 (iOS)
 - **iOS project:** `ios/App/App.xcworkspace`, CocoaPods, deployment target iOS 14.0
@@ -23,26 +24,29 @@ YogaFlow (`yogalate`) is a mobile-first yoga pose study app. Learners flip throu
 - **E2E tests:** Cypress
 - **Lint:** ESLint 8 with `eslint-plugin-vue` and `@vue/eslint-config-typescript`
 
-There is no backend. Pose content lives in `src/data/yogaData.json`. Images live in `public/posesBasic/`.
+There is no backend. Pose metadata lives in `src/data/yogaData.json`. Localized names, cues, and narrator scripts live in `src/locales/poses/`. Images live in `public/posesBasic/`. Optional narrator clips and music live under `public/audio/`.
 
 ## Repository layout
 
 ```
 src/
   App.vue                 # ion-app shell
-  main.ts                 # Ionic Vue bootstrap
-  router/index.ts         # routes
-  views/                  # Welcome, Study, Poses, Score, PoseDetail
-  components/PoseCard.vue
-  data/yogaData.json
+  main.ts                 # Ionic Vue + i18n bootstrap
+  router/index.ts         # tabbed routes, including /poses/:id
+  views/                  # Home, Library, Practice, Progress, Study, Score, Detail, Narrator
+  components/             # PoseCard, LanguageSelector
+  data/yogaData.json      # pose catalog metadata and slug ids
+  locales/                # UI strings and lazy pose content
+  audio/                  # narrator state and audio engine
   theme/variables.css
 public/                   # static web assets copied into the Vite build
 ios/App/                  # Capacitor iOS Xcode workspace, Podfile, native sources
-scripts/                  # version sync, iOS prepare/build/archive, e2e CI helper
+scripts/                  # version sync, iOS prepare/build/archive, e2e CI helper, i18n check
 tests/unit/               # Vitest specs
 tests/e2e/                # Cypress specs
 .github/workflows/        # CI and TestFlight release
 docs/ios-release.md       # Apple credentials and publishing steps
+docs/screenshots/         # README screenshots
 ```
 
 Generated and gitignored iOS files include `ios/App/App/public`, `ios/App/App/capacitor.config.json`, `ios/App/App/config.xml`, and `ios/App/Pods`. Recreate them with Capacitor sync; do not commit them.
@@ -82,6 +86,7 @@ npm run ios:sync
 npm run lint
 npm run lint:fix
 npm run typecheck
+npm run check:i18n
 npm run test:unit
 npm run test:unit:watch
 npm run test:e2e          # expects the app at cypress baseUrl (default Vite :5173)
@@ -124,8 +129,9 @@ Do not commit certificates, provisioning profiles, or App Store Connect `.p8` ke
 - Prefer Ionic components (`ion-page`, `ion-content`, `ion-button`, and so on) for screens.
 - Keep route screens in `src/views/` and reusable UI in `src/components/`.
 - Use the `@/` alias for `src/` imports.
-- Load pose content from `src/data/yogaData.json`; image paths are `/posesBasic/<image_name>`.
-- Call native APIs through Capacitor plugins (`@capacitor/browser`, haptics, status bar, and others already in `package.json`).
+- Load pose metadata from `src/data/yogaData.json` and localized pose copy from `src/locales/poses/`; image paths are `/posesBasic/<image_name>`.
+- Route pose screens by slug (`/poses/:id`), not array index.
+- Call native APIs through Capacitor plugins (`@capacitor/browser`, haptics, preferences, status bar, and others already in `package.json`).
 - Match existing mobile UX: touch-friendly targets, Ionic CSS variables, and the teal accent used on welcome/study screens (`#2B8A8A`).
 - Follow `.cursorrules` for Ionic/Vue/Capacitor style.
 - Do not edit generated Capacitor iOS web assets by hand.
@@ -135,7 +141,7 @@ Do not commit certificates, provisioning profiles, or App Store Connect `.p8` ke
 ## Agent workflow notes
 
 - Install with `npm ci`, not `npm install`, unless you intentionally change dependencies.
-- Run `npm run lint`, `npm run test:unit`, and `npm run build` before considering a change complete.
+- Run `npm run lint`, `npm run check:i18n`, `npm run typecheck`, `npm run test:unit`, and `npm run build` before considering a change complete.
 - iOS compile/archive steps require macOS. On Linux, verify the web pipeline and scripts; leave native compilation to the macOS CI jobs.
 - If you change user-visible web UI, verify the affected screens in the browser.
 - Target pull requests at `start` unless a task says otherwise.

@@ -1,0 +1,924 @@
+{
+  "balancing-table": {
+    "name": "Mesa de Equilibrio",
+    "cues": [
+      "Mantén el pecho amplio y abierto",
+      "Deja que los omóplatos se mantengan anchos y abiertos en la parte alta de la espalda"
+    ],
+    "narrator": {
+      "intro": "Mesa de Equilibrio, también llamada Dandayamna Bharmanasana, es una postura de equilibrio. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Mesa de Equilibrio. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Mesa de Equilibrio con control. Mantén el pecho amplio y abierto.",
+        "hold": "Sostén Mesa de Equilibrio. Mantén el pecho amplio y abierto Deja que los omóplatos se mantengan anchos y abiertos en la parte alta de la espalda",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Mesa de Equilibrio despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "bridge": {
+    "name": "Puente",
+    "cues": [
+      "Presiona los pies contra la esterilla",
+      "Lleva las rodillas en la misma dirección que los dedos de los pies"
+    ],
+    "narrator": {
+      "intro": "Puente, también llamada Setu Bandha Sarvangasana, es una postura de extensión hacia atrás.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Puente. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Puente con control. Presiona los pies contra la esterilla.",
+        "hold": "Sostén Puente. Presiona los pies contra la esterilla Lleva las rodillas en la misma dirección que los dedos de los pies",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Puente despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "boat": {
+    "name": "Barco",
+    "cues": [
+      "Mantén el pecho elevado y abierto",
+      "La espalda permanece recta",
+      "Activa los cuádriceps"
+    ],
+    "narrator": {
+      "intro": "Barco, también llamada Navasana, es una postura sentada.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Barco. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Barco con control. Mantén el pecho elevado y abierto.",
+        "hold": "Sostén Barco. Mantén el pecho elevado y abierto La espalda permanece recta Activa los cuádriceps",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Barco despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "bound-angle": {
+    "name": "Ángulo Atado",
+    "cues": [
+      "Acerca los talones hacia la pelvis",
+      "Lleva el pecho hacia los pies"
+    ],
+    "narrator": {
+      "intro": "Ángulo Atado, también llamada Baddha Konasana, es una postura sentada.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Ángulo Atado. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Ángulo Atado con control. Acerca los talones hacia la pelvis.",
+        "hold": "Sostén Ángulo Atado. Acerca los talones hacia la pelvis Lleva el pecho hacia los pies",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Ángulo Atado despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "bow": {
+    "name": "Arco",
+    "cues": [
+      "Mantén el pecho proyectado hacia arriba y adelante",
+      "Alarga la columna para evitar comprimir la zona lumbar"
+    ],
+    "narrator": {
+      "intro": "Arco, también llamada Dhanurasana, es una postura de extensión hacia atrás.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Arco. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Arco con control. Mantén el pecho proyectado hacia arriba y adelante.",
+        "hold": "Sostén Arco. Mantén el pecho proyectado hacia arriba y adelante Alarga la columna para evitar comprimir la zona lumbar",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Arco despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "camel": {
+    "name": "Camello",
+    "cues": [
+      "Eleva el pecho y el torso hacia arriba",
+      "Alcanza hacia atrás los tobillos o los pies"
+    ],
+    "narrator": {
+      "intro": "Camello, también llamada Ustrasana, es una postura de extensión hacia atrás.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Camello. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Camello con control. Eleva el pecho y el torso hacia arriba.",
+        "hold": "Sostén Camello. Eleva el pecho y el torso hacia arriba Alcanza hacia atrás los tobillos o los pies",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Camello despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "cat": {
+    "name": "Gato",
+    "cues": [
+      "Lleva el abdomen hacia la columna",
+      "Empuja con dedos y palmas mientras elevas la columna hacia el cielo"
+    ],
+    "narrator": {
+      "intro": "Gato, también llamada Marjaryasana, es una postura sentada.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Gato. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Gato con control. Lleva el abdomen hacia la columna.",
+        "hold": "Sostén Gato. Lleva el abdomen hacia la columna Empuja con dedos y palmas mientras elevas la columna hacia el cielo",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Gato despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "chair": {
+    "name": "Silla",
+    "cues": [
+      "Junta los muslos",
+      "Mantén la mayor parte del peso en los talones"
+    ],
+    "narrator": {
+      "intro": "Silla, también llamada Utkatasana, es una postura de pie.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Silla. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Silla con control. Junta los muslos.",
+        "hold": "Sostén Silla. Junta los muslos Mantén la mayor parte del peso en los talones",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Silla despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "chaturanga": {
+    "name": "Chaturanga",
+    "cues": [
+      "Mantén los hombros por encima de los codos",
+      "Activa por completo los músculos de las piernas"
+    ],
+    "narrator": {
+      "intro": "Chaturanga, también llamada Chaturanga Dandasana, es una postura de pie.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Chaturanga. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Chaturanga con control. Mantén los hombros por encima de los codos.",
+        "hold": "Sostén Chaturanga. Mantén los hombros por encima de los codos Activa por completo los músculos de las piernas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Chaturanga despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "child": {
+    "name": "Niño",
+    "cues": [
+      "Hunde las caderas hacia los talones",
+      "Extiéndete a través de los dedos"
+    ],
+    "narrator": {
+      "intro": "Niño, también llamada Balasana, es una postura restaurativa.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Niño. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Niño con control. Hunde las caderas hacia los talones.",
+        "hold": "Sostén Niño. Hunde las caderas hacia los talones Extiéndete a través de los dedos",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Niño despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "cobra": {
+    "name": "Cobra",
+    "cues": [
+      "Presiona las palmas y trabaja para estirar los brazos"
+    ],
+    "narrator": {
+      "intro": "Cobra, también llamada Bhujangasana, es una postura de extensión hacia atrás.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Cobra. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Cobra con control. Presiona las palmas y trabaja para estirar los brazos.",
+        "hold": "Sostén Cobra. Presiona las palmas y trabaja para estirar los brazos",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Cobra despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "cow": {
+    "name": "Vaca",
+    "cues": [
+      "Lleva el abdomen hacia la esterilla",
+      "Mantén el pecho abierto"
+    ],
+    "narrator": {
+      "intro": "Vaca, también llamada Bitilasana, es una postura sentada.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Vaca. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Vaca con control. Lleva el abdomen hacia la esterilla.",
+        "hold": "Sostén Vaca. Lleva el abdomen hacia la esterilla Mantén el pecho abierto",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Vaca despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "cow-face": {
+    "name": "Cara de Vaca",
+    "cues": [
+      "Apila las rodillas una sobre la otra",
+      "Lleva las rodillas hacia la esterilla"
+    ],
+    "narrator": {
+      "intro": "Cara de Vaca, también llamada Gomukhasana, es una postura sentada. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Cara de Vaca. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Cara de Vaca con control. Apila las rodillas una sobre la otra.",
+        "hold": "Sostén Cara de Vaca. Apila las rodillas una sobre la otra Lleva las rodillas hacia la esterilla",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Cara de Vaca despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "crescent-lunge": {
+    "name": "Estocada Creciente",
+    "cues": [
+      "Alinea la rodilla con el tobillo",
+      "Eleva el torso y lleva el ombligo hacia la columna"
+    ],
+    "narrator": {
+      "intro": "Estocada Creciente, también llamada Anjaneyasana, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Estocada Creciente. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Estocada Creciente con control. Alinea la rodilla con el tobillo.",
+        "hold": "Sostén Estocada Creciente. Alinea la rodilla con el tobillo Eleva el torso y lleva el ombligo hacia la columna",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Estocada Creciente despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "dancer": {
+    "name": "Bailarín",
+    "cues": [
+      "Mantén la mirada fija al frente",
+      "Enraíza las cuatro esquinas del pie de apoyo"
+    ],
+    "narrator": {
+      "intro": "Bailarín, también llamada Natarajasana, es una postura de equilibrio. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Bailarín. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Bailarín con control. Mantén la mirada fija al frente.",
+        "hold": "Sostén Bailarín. Mantén la mirada fija al frente Enraíza las cuatro esquinas del pie de apoyo",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Bailarín despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Muévete despacio y omite esta postura si sientes dolor agudo, mareo o tensión articular. Consulta a un profesor si tienes dudas."
+    }
+  },
+  "dolphin": {
+    "name": "Delfín",
+    "cues": [
+      "Eleva el coxis",
+      "Alarga el torso"
+    ],
+    "narrator": {
+      "intro": "Delfín, también llamada Ardha Pincha Mayurasana, es una postura de inversión.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Delfín. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Delfín con control. Eleva el coxis.",
+        "hold": "Sostén Delfín. Eleva el coxis Alarga el torso",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Delfín despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "eagle": {
+    "name": "Águila",
+    "cues": [
+      "Siéntate sobre las caderas",
+      "Activa el centro",
+      "Hunde más las caderas para profundizar la postura"
+    ],
+    "narrator": {
+      "intro": "Águila, también llamada Garudasana, es una postura de equilibrio. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Águila. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Águila con control. Siéntate sobre las caderas.",
+        "hold": "Sostén Águila. Siéntate sobre las caderas Activa el centro Hunde más las caderas para profundizar la postura",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Águila despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "downward-facing-dog": {
+    "name": "Perro Boca Abajo",
+    "cues": [
+      "Enraíza las manos y lleva los talones hacia el suelo"
+    ],
+    "narrator": {
+      "intro": "Perro Boca Abajo, también llamada Adho Mukha Svanasana, es una postura de inversión.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Perro Boca Abajo. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Perro Boca Abajo con control. Enraíza las manos y lleva los talones hacia el suelo.",
+        "hold": "Sostén Perro Boca Abajo. Enraíza las manos y lleva los talones hacia el suelo",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Perro Boca Abajo despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "easy": {
+    "name": "Postura Fácil",
+    "cues": [
+      "Presiona de forma uniforme hacia la tierra",
+      "Relaja los hombros",
+      "Alárgate a través de la columna"
+    ],
+    "narrator": {
+      "intro": "Postura Fácil, también llamada Sukhasana, es una postura sentada.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Postura Fácil. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Postura Fácil con control. Presiona de forma uniforme hacia la tierra.",
+        "hold": "Sostén Postura Fácil. Presiona de forma uniforme hacia la tierra Relaja los hombros Alárgate a través de la columna",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Postura Fácil despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "extended-side-angle": {
+    "name": "Ángulo Lateral Extendido",
+    "cues": [
+      "Enraíza el borde externo del pie de atrás",
+      "Gira el pecho hacia arriba"
+    ],
+    "narrator": {
+      "intro": "Ángulo Lateral Extendido, también llamada Utthita Parsvakonasana, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Ángulo Lateral Extendido. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Ángulo Lateral Extendido con control. Enraíza el borde externo del pie de atrás.",
+        "hold": "Sostén Ángulo Lateral Extendido. Enraíza el borde externo del pie de atrás Gira el pecho hacia arriba",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Ángulo Lateral Extendido despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "goddess": {
+    "name": "Diosa",
+    "cues": [
+      "Activa el centro",
+      "Trabaja para llevar los muslos paralelos a la esterilla",
+      "Hunde más las caderas"
+    ],
+    "narrator": {
+      "intro": "Diosa, también llamada Utkata Konasana, es una postura de pie.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Diosa. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Diosa con control. Activa el centro.",
+        "hold": "Sostén Diosa. Activa el centro Trabaja para llevar los muslos paralelos a la esterilla Hunde más las caderas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Diosa despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "half-moon": {
+    "name": "Media Luna",
+    "cues": [
+      "Presiona el pie de apoyo",
+      "Mantén los hombros apilados",
+      "Mantén las caderas apiladas"
+    ],
+    "narrator": {
+      "intro": "Media Luna, también llamada Ardha Chandrasana, es una postura de equilibrio. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Media Luna. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Media Luna con control. Presiona el pie de apoyo.",
+        "hold": "Sostén Media Luna. Presiona el pie de apoyo Mantén los hombros apilados Mantén las caderas apiladas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Media Luna despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "halfway-lift": {
+    "name": "Elevación a Mitad",
+    "cues": [
+      "Mantén la espalda plana mientras te alargas hacia delante",
+      "Aleja los hombros de las orejas"
+    ],
+    "narrator": {
+      "intro": "Elevación a Mitad, también llamada Ardha Uttanasana, es una postura de pie.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Elevación a Mitad. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Elevación a Mitad con control. Mantén la espalda plana mientras te alargas hacia delante.",
+        "hold": "Sostén Elevación a Mitad. Mantén la espalda plana mientras te alargas hacia delante Aleja los hombros de las orejas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Elevación a Mitad despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "high-lunge": {
+    "name": "Estocada Alta",
+    "cues": [
+      "Alinea la rodilla delantera con el tobillo",
+      "Activa glúteos y cuádriceps para mantener las piernas fuertes"
+    ],
+    "narrator": {
+      "intro": "Estocada Alta, también llamada Ashta Chandrasana, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Estocada Alta. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Estocada Alta con control. Alinea la rodilla delantera con el tobillo.",
+        "hold": "Sostén Estocada Alta. Alinea la rodilla delantera con el tobillo Activa glúteos y cuádriceps para mantener las piernas fuertes",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Estocada Alta despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "happy-baby": {
+    "name": "Bebé Feliz",
+    "cues": [
+      "Sujeta los pies o los tobillos",
+      "Lleva el coxis hacia la esterilla"
+    ],
+    "narrator": {
+      "intro": "Bebé Feliz, también llamada Ananda Balasana, es una postura restaurativa.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Bebé Feliz. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Bebé Feliz con control. Sujeta los pies o los tobillos.",
+        "hold": "Sostén Bebé Feliz. Sujeta los pies o los tobillos Lleva el coxis hacia la esterilla",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Bebé Feliz despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "lizard": {
+    "name": "Lagarto",
+    "cues": [
+      "Mantén los hombros anchos",
+      "Deja que la columna permanezca alargada"
+    ],
+    "narrator": {
+      "intro": "Lagarto, también llamada Utthan Pristhasana, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Lagarto. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Lagarto con control. Mantén los hombros anchos.",
+        "hold": "Sostén Lagarto. Mantén los hombros anchos Deja que la columna permanezca alargada",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Lagarto despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "locust": {
+    "name": "Langosta",
+    "cues": [
+      "Ensancha las clavículas y el pecho",
+      "Eleva el pecho hacia arriba"
+    ],
+    "narrator": {
+      "intro": "Langosta, también llamada Salabhasana, es una postura de extensión hacia atrás.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Langosta. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Langosta con control. Ensancha las clavículas y el pecho.",
+        "hold": "Sostén Langosta. Ensancha las clavículas y el pecho Eleva el pecho hacia arriba",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Langosta despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "mountain": {
+    "name": "Montaña",
+    "cues": [
+      "Activa el centro",
+      "Deja el pecho abierto",
+      "Eleva ligeramente las rótulas"
+    ],
+    "narrator": {
+      "intro": "Montaña, también llamada Tadasana, es una postura de pie.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Montaña. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Montaña con control. Activa el centro.",
+        "hold": "Sostén Montaña. Activa el centro Deja el pecho abierto Eleva ligeramente las rótulas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Montaña despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "savasana": {
+    "name": "Savasana",
+    "cues": [
+      "Cierra los ojos",
+      "Relaja la mandíbula",
+      "Deja los brazos descansar cómodamente lejos del cuerpo"
+    ],
+    "narrator": {
+      "intro": "Savasana, también llamada Savasana, es una postura restaurativa.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Savasana. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Savasana con control. Cierra los ojos.",
+        "hold": "Sostén Savasana. Cierra los ojos Relaja la mandíbula Deja los brazos descansar cómodamente lejos del cuerpo",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Savasana despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "seated-forward-fold": {
+    "name": "Pinza Sentada",
+    "cues": [
+      "Activa el centro",
+      "Aleja los hombros de las orejas"
+    ],
+    "narrator": {
+      "intro": "Pinza Sentada, también llamada Paschimottanasana, es una postura sentada.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Pinza Sentada. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Pinza Sentada con control. Activa el centro.",
+        "hold": "Sostén Pinza Sentada. Activa el centro Aleja los hombros de las orejas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Pinza Sentada despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "seated-spinal-twist": {
+    "name": "Torsión Sentada",
+    "cues": [
+      "Alárgate a través de la columna",
+      "Activa el centro"
+    ],
+    "narrator": {
+      "intro": "Torsión Sentada, también llamada Ardha Matsyendrasana, es una postura sentada. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Torsión Sentada. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Torsión Sentada con control. Alárgate a través de la columna.",
+        "hold": "Sostén Torsión Sentada. Alárgate a través de la columna Activa el centro",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Torsión Sentada despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "side-plank": {
+    "name": "Plancha Lateral",
+    "cues": [
+      "Apila los pies",
+      "Activa los cuádriceps",
+      "Apila los hombros"
+    ],
+    "narrator": {
+      "intro": "Plancha Lateral, también llamada Vasisthasana, es una postura de equilibrio. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Plancha Lateral. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Plancha Lateral con control. Apila los pies.",
+        "hold": "Sostén Plancha Lateral. Apila los pies Activa los cuádriceps Apila los hombros",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Plancha Lateral despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "standing-forward-fold": {
+    "name": "Pinza de Pie",
+    "cues": [
+      "Deja que la flexión nazca en las caderas, no en la cintura",
+      "Mantén el torso y la columna largos al plegarte"
+    ],
+    "narrator": {
+      "intro": "Pinza de Pie, también llamada Uttanasana, es una postura de pie.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Pinza de Pie. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Pinza de Pie con control. Deja que la flexión nazca en las caderas, no en la cintura.",
+        "hold": "Sostén Pinza de Pie. Deja que la flexión nazca en las caderas, no en la cintura Mantén el torso y la columna largos al plegarte",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Pinza de Pie despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "seated-straddle": {
+    "name": "Apertura Sentada",
+    "cues": [
+      "Mantén la columna larga para no encorvarte",
+      "Aleja los hombros de las orejas"
+    ],
+    "narrator": {
+      "intro": "Apertura Sentada, también llamada Upavistha Konasana, es una postura sentada.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Apertura Sentada. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Apertura Sentada con control. Mantén la columna larga para no encorvarte.",
+        "hold": "Sostén Apertura Sentada. Mantén la columna larga para no encorvarte Aleja los hombros de las orejas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Apertura Sentada despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "supine-twist": {
+    "name": "Torsión Supina",
+    "cues": [
+      "Mantén la columna larga",
+      "Deja los hombros apoyados en el suelo"
+    ],
+    "narrator": {
+      "intro": "Torsión Supina, también llamada Jathara Parivartanasana, es una postura restaurativa. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Torsión Supina. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Torsión Supina con control. Mantén la columna larga.",
+        "hold": "Sostén Torsión Supina. Mantén la columna larga Deja los hombros apoyados en el suelo",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Torsión Supina despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "three-legged-dog": {
+    "name": "Perro de Tres Patas",
+    "cues": [
+      "Alárgate a través de la pierna de atrás",
+      "Activa el centro"
+    ],
+    "narrator": {
+      "intro": "Perro de Tres Patas, también llamada Eka Pada Adho Mukha Svanasana, es una postura de inversión. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Perro de Tres Patas. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Perro de Tres Patas con control. Alárgate a través de la pierna de atrás.",
+        "hold": "Sostén Perro de Tres Patas. Alárgate a través de la pierna de atrás Activa el centro",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Perro de Tres Patas despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "tree": {
+    "name": "Árbol",
+    "cues": [
+      "Baja los hombros por la espalda",
+      "Enraíza la pierna de apoyo",
+      "Mantén la mirada en un punto fijo"
+    ],
+    "narrator": {
+      "intro": "Árbol, también llamada Vrksasana, es una postura de equilibrio. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Árbol. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Árbol con control. Baja los hombros por la espalda.",
+        "hold": "Sostén Árbol. Baja los hombros por la espalda Enraíza la pierna de apoyo Mantén la mirada en un punto fijo",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Árbol despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "triangle": {
+    "name": "Triángulo",
+    "cues": [
+      "Eleva los arcos de los pies",
+      "Mantén los brazos en línea con los hombros"
+    ],
+    "narrator": {
+      "intro": "Triángulo, también llamada Trikonasana, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Triángulo. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Triángulo con control. Eleva los arcos de los pies.",
+        "hold": "Sostén Triángulo. Eleva los arcos de los pies Mantén los brazos en línea con los hombros",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Triángulo despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "plow": {
+    "name": "Arado",
+    "cues": [
+      "Presiona los dedos de los pies contra la esterilla",
+      "Activa el centro"
+    ],
+    "narrator": {
+      "intro": "Arado, también llamada Halasana, es una postura de inversión.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Arado. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Arado con control. Presiona los dedos de los pies contra la esterilla.",
+        "hold": "Sostén Arado. Presiona los dedos de los pies contra la esterilla Activa el centro",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Arado despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Muévete despacio y omite esta postura si sientes dolor agudo, mareo o tensión articular. Consulta a un profesor si tienes dudas."
+    }
+  },
+  "pigeon": {
+    "name": "Paloma",
+    "cues": [
+      "Cuadra las caderas hacia el frente de la esterilla",
+      "Presiona con suavidad el empeine del pie de atrás"
+    ],
+    "narrator": {
+      "intro": "Paloma, también llamada Rajakapotasana, es una postura restaurativa. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Paloma. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Paloma con control. Cuadra las caderas hacia el frente de la esterilla.",
+        "hold": "Sostén Paloma. Cuadra las caderas hacia el frente de la esterilla Presiona con suavidad el empeine del pie de atrás",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Paloma despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "pyramid": {
+    "name": "Pirámide",
+    "cues": [
+      "Mantén el torso alargado",
+      "Presiona con firmeza los bordes externos de ambos pies"
+    ],
+    "narrator": {
+      "intro": "Pirámide, también llamada Parsvottanasana, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Pirámide. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Pirámide con control. Mantén el torso alargado.",
+        "hold": "Sostén Pirámide. Mantén el torso alargado Presiona con firmeza los bordes externos de ambos pies",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Pirámide despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "upward-facing-dog": {
+    "name": "Perro Boca Arriba",
+    "cues": [
+      "Baja los hombros por la espalda",
+      "Activa el abdomen",
+      "Mantén el pecho elevado y abierto"
+    ],
+    "narrator": {
+      "intro": "Perro Boca Arriba, también llamada Urdhva Mukha Svanasana, es una postura de extensión hacia atrás.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Perro Boca Arriba. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Perro Boca Arriba con control. Baja los hombros por la espalda.",
+        "hold": "Sostén Perro Boca Arriba. Baja los hombros por la espalda Activa el abdomen Mantén el pecho elevado y abierto",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Perro Boca Arriba despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "warrior-1": {
+    "name": "Guerrero I",
+    "cues": [
+      "Mantén las caderas cuadradas hacia el frente de la esterilla",
+      "Lleva el coxis hacia la esterilla"
+    ],
+    "narrator": {
+      "intro": "Guerrero I, también llamada Virabhadrasana I, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Guerrero I. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Guerrero I con control. Mantén las caderas cuadradas hacia el frente de la esterilla.",
+        "hold": "Sostén Guerrero I. Mantén las caderas cuadradas hacia el frente de la esterilla Lleva el coxis hacia la esterilla",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Guerrero I despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "warrior-2": {
+    "name": "Guerrero II",
+    "cues": [
+      "Alinea la rodilla delantera sobre el tobillo",
+      "Trabaja para llevar el muslo delantero paralelo a la esterilla"
+    ],
+    "narrator": {
+      "intro": "Guerrero II, también llamada Virabhadrasana II, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Guerrero II. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Guerrero II con control. Alinea la rodilla delantera sobre el tobillo.",
+        "hold": "Sostén Guerrero II. Alinea la rodilla delantera sobre el tobillo Trabaja para llevar el muslo delantero paralelo a la esterilla",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Guerrero II despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "warrior-3": {
+    "name": "Guerrero III",
+    "cues": [
+      "Presiona con firmeza el pie de apoyo",
+      "Activa el centro",
+      "Enmarca los brazos junto a las orejas"
+    ],
+    "narrator": {
+      "intro": "Guerrero III, también llamada Virabhadrasana III, es una postura de equilibrio. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Guerrero III. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Guerrero III con control. Presiona con firmeza el pie de apoyo.",
+        "hold": "Sostén Guerrero III. Presiona con firmeza el pie de apoyo Activa el centro Enmarca los brazos junto a las orejas",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Guerrero III despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "wheel": {
+    "name": "Rueda",
+    "cues": [
+      "Presiona de forma uniforme con brazos y piernas",
+      "Eleva las caderas hacia el cielo"
+    ],
+    "narrator": {
+      "intro": "Rueda, también llamada Urdhva Dhanurasana, es una postura de extensión hacia atrás.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Rueda. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Rueda con control. Presiona de forma uniforme con brazos y piernas.",
+        "hold": "Sostén Rueda. Presiona de forma uniforme con brazos y piernas Eleva las caderas hacia el cielo",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Rueda despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Muévete despacio y omite esta postura si sientes dolor agudo, mareo o tensión articular. Consulta a un profesor si tienes dudas."
+    }
+  },
+  "wide-legged-forward-fold": {
+    "name": "Pinza de Piernas Abiertas",
+    "cues": [
+      "Pliega desde las caderas",
+      "Activa el centro para mantener el equilibrio"
+    ],
+    "narrator": {
+      "intro": "Pinza de Piernas Abiertas, también llamada Prasarita Padottanasana, es una postura de pie.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Pinza de Piernas Abiertas. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Pinza de Piernas Abiertas con control. Pliega desde las caderas.",
+        "hold": "Sostén Pinza de Piernas Abiertas. Pliega desde las caderas Activa el centro para mantener el equilibrio",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Pinza de Piernas Abiertas despacio y vuelve a una posición neutra."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  },
+  "reverse-warrior": {
+    "name": "Guerrero Invertido",
+    "cues": [
+      "Lleva el brazo de arriba hacia atrás y abre el pecho",
+      "Mantén la rodilla delantera flexionada y alineada con el tobillo",
+      "Presiona con firmeza el borde externo del pie de atrás"
+    ],
+    "narrator": {
+      "intro": "Guerrero Invertido, también llamada Viparita Virabhadrasana, es una postura de pie. Practica ambos lados.",
+      "steps": {
+        "setup": "Colócate en una posición inicial cómoda para Guerrero Invertido. Relaja el rostro y encuentra una respiración estable.",
+        "enter": "Entra en Guerrero Invertido con control. Lleva el brazo de arriba hacia atrás y abre el pecho.",
+        "hold": "Sostén Guerrero Invertido. Lleva el brazo de arriba hacia atrás y abre el pecho Mantén la rodilla delantera flexionada y alineada con el tobillo Presiona con firmeza el borde externo del pie de atrás",
+        "breathe": "Permanece en la postura y respira de forma uniforme. Que cada inhalación cree longitud y cada exhalación cree soltura.",
+        "exit": "Sal de Guerrero Invertido despacio y vuelve a una posición neutra. Luego repite en el otro lado."
+      },
+      "breath": "Inhala para alargar la columna. Exhala para asentarte más profundo sin forzar.",
+      "cautions": "Mantén la respiración suave. Sal de la postura si sientes pinzamiento, hormigueo o molestia aguda."
+    }
+  }
+}

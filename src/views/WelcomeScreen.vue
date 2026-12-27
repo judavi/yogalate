@@ -1,48 +1,33 @@
 <template>
   <ion-page>
     <ion-content :fullscreen="true">
-      <!-- Hero Banner -->
       <div class="hero-banner">
-        <img src="/hero.png" alt="Yoga Studio" class="hero-image"/>
+        <img src="/hero.png" :alt="t('home.title')" class="hero-image" />
         <div class="hero-overlay"></div>
       </div>
 
-      <!-- Welcome Content -->
       <div class="welcome-content">
-        <h1 class="welcome-title">Yoga Flow</h1>
-        <p class="welcome-description">
-          Learn yoga poses the fun way! Flip through pose cards, guess the correct name, and improve your practice!
-        </p>
+        <h1 class="welcome-title">{{ t('home.title') }}</h1>
+        <p class="welcome-description">{{ t('home.description') }}</p>
+        <LanguageSelector />
       </div>
 
-      <!-- Action Buttons -->
       <div class="action-buttons">
-        <ion-button 
-          expand="block" 
-          class="start-button" 
-          @click="goToStudy"
-          :router-link="false"
-        >
+        <ion-button expand="block" class="start-button" @click="goToStudy">
           <ion-icon :icon="playOutline" slot="start"></ion-icon>
-          Start Practice
+          {{ t('home.startQuiz') }}
         </ion-button>
-        <ion-button 
-          expand="block" 
-          fill="outline" 
-          class="library-button" 
-          @click="goToPoses"
-        >
+        <ion-button expand="block" fill="outline" class="library-button" @click="goToPoses">
           <ion-icon :icon="libraryOutline" slot="start"></ion-icon>
-          Poses Library
+          {{ t('home.openLibrary') }}
         </ion-button>
-        <ion-button 
-          expand="block" 
-          fill="clear" 
-          class="support-button"
-          @click="openSupportLink"
-        >
+        <ion-button expand="block" fill="outline" class="library-button" @click="goToPractice">
+          <ion-icon :icon="headsetOutline" slot="start"></ion-icon>
+          {{ t('home.openPractice') }}
+        </ion-button>
+        <ion-button expand="block" fill="clear" class="support-button" @click="openSupportLink">
           <ion-icon :icon="heartOutline" slot="start"></ion-icon>
-          Support Creator
+          {{ t('home.support') }}
         </ion-button>
       </div>
     </ion-content>
@@ -51,27 +36,25 @@
 
 <script setup lang="ts">
 import { IonPage, IonContent, IonButton, IonIcon } from '@ionic/vue';
-import { playOutline, libraryOutline, heartOutline } from 'ionicons/icons';
+import { playOutline, libraryOutline, heartOutline, headsetOutline } from 'ionicons/icons';
 import { useRouter } from 'vue-router';
+import { useI18n } from 'vue-i18n';
 import { Browser } from '@capacitor/browser';
+import LanguageSelector from '@/components/LanguageSelector.vue';
 
 const router = useRouter();
+const { t } = useI18n();
 
-// Add async/await to ensure navigation completes
 const goToStudy = async () => {
-  try {
-    await router.replace('/study');
-  } catch (error) {
-    console.error('Navigation error:', error);
-  }
+  await router.push('/study');
 };
 
 const goToPoses = async () => {
-  try {
-    await router.replace('/poses');
-  } catch (error) {
-    console.error('Navigation error:', error);
-  }
+  await router.push('/poses');
+};
+
+const goToPractice = async () => {
+  await router.push('/practice');
 };
 
 const openSupportLink = async () => {
@@ -80,12 +63,12 @@ const openSupportLink = async () => {
 </script>
 
 <style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
-
 .hero-banner {
   position: relative;
   width: 100%;
-  height: 45vh;
+  height: 22vh;
+  min-height: 140px;
+  max-height: 180px;
   overflow: hidden;
 }
 
@@ -97,87 +80,60 @@ const openSupportLink = async () => {
 
 .hero-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4));
+  inset: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.35));
 }
 
 .welcome-content {
-  padding: 32px 24px;
+  padding: 24px 24px 8px;
   text-align: center;
-  background: white;
-  margin-top: -40px;
+  background: var(--ion-background-color);
+  margin-top: -28px;
   position: relative;
-  border-radius: 32px 32px 0 0;
-  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 28px 28px 0 0;
 }
 
 .welcome-title {
-  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 32px;
-  color: #2B8A8A;
-  margin: 0 0 16px 0;
+  color: var(--ion-color-primary);
+  margin: 0 0 12px 0;
 }
 
 .welcome-description {
-  font-family: 'Poppins', sans-serif;
   font-size: 16px;
   line-height: 1.6;
-  color: #666;
-  margin: 0;
-  padding: 0 16px;
+  color: var(--yogalate-muted);
+  margin: 0 0 16px;
+  padding: 0 8px;
 }
 
 .action-buttons {
-  padding: 24px;
+  padding: 16px 24px 32px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  background: white;
+  gap: 12px;
+  background: var(--ion-background-color);
 }
 
 ion-button {
-  height: 56px;
-  font-family: 'Poppins', sans-serif;
+  height: 52px;
   font-weight: 600;
   font-size: 16px;
   --border-radius: 12px;
-  transition: all 0.2s ease;
-}
-
-ion-button ion-icon {
-  font-size: 20px;
-  margin-right: 8px;
 }
 
 .start-button {
-  --background: #2B8A8A;
-  --background-hover: #247777;
+  --background: var(--ion-color-primary);
 }
 
 .library-button {
-  --border-color: #2B8A8A;
-  --color: #2B8A8A;
+  --border-color: var(--ion-color-primary);
+  --color: var(--ion-color-primary);
   --border-width: 2px;
 }
 
 .support-button {
-  --background: #F5F5F5;
-  --color: #2D3436;
+  --color: var(--ion-text-color);
 }
-
-ion-button:hover {
-  transform: scale(1.02);
-}
-
-ion-button:active {
-  transform: scale(0.98);
-}
-
-ion-content {
-  --background: #FFFFFF;
-}
-</style> 
+</style>

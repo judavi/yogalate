@@ -16,6 +16,7 @@
     "test:e2e:ci": "bash scripts/run-e2e-ci.sh",
     "test:unit": "vitest run",
     "test:unit:watch": "vitest",
+    "check:i18n": "node scripts/check-i18n.mjs",
     "lint": "eslint . --ext .js,.cjs,.mjs,.ts,.vue",
     "lint:fix": "eslint . --ext .js,.cjs,.mjs,.ts,.vue --fix",
     "cap:sync": "npm run build && npx cap sync",
@@ -32,12 +33,14 @@
     "@capacitor/haptics": "7.0.0",
     "@capacitor/ios": "^7.0.1",
     "@capacitor/keyboard": "7.0.0",
+    "@capacitor/preferences": "^7.0.4",
     "@capacitor/status-bar": "7.0.0",
     "@ionic/vue": "^8.0.0",
     "@ionic/vue-router": "^8.0.0",
     "canvas-confetti": "^1.9.3",
     "ionicons": "^7.0.0",
     "vue": "^3.3.0",
+    "vue-i18n": "^11.7.1",
     "vue-router": "^4.2.0"
   },
   "devDependencies": {
@@ -57,5 +60,5 @@
     "vitest": "^0.34.6",
     "vue-tsc": "^2.1.10"
   },
-  "description": "YogaFlow: an Ionic Vue app for learning yoga poses"
+  "description": "Yogalate helps you learn yoga poses, practice with a narrator, and quiz yourself."
 }

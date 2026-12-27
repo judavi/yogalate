@@ -1,0 +1,135 @@
+{
+  "app": {
+    "name": "Yogalate",
+    "tagline": "Aprende posturas de yoga, practica con un narrador y sigue tu progreso."
+  },
+  "tabs": {
+    "home": "Inicio",
+    "library": "Biblioteca",
+    "practice": "Práctica",
+    "progress": "Progreso"
+  },
+  "common": {
+    "back": "Atrás",
+    "settings": "Ajustes",
+    "close": "Cerrar"
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "Inglés",
+    "es": "Español"
+  },
+  "home": {
+    "title": "Yogalate",
+    "description": "Explora las posturas, escucha una práctica guiada y pon a prueba los nombres en sánscrito.",
+    "startQuiz": "Empezar cuestionario",
+    "openLibrary": "Biblioteca de posturas",
+    "openPractice": "Escuchar y practicar",
+    "support": "Apoyar al creador"
+  },
+  "library": {
+    "title": "Biblioteca de posturas",
+    "search": "Buscar posturas",
+    "allCategories": "Todas",
+    "sanskrit": "Sánscrito",
+    "english": "Español",
+    "empty": "Ninguna postura coincide con esa búsqueda.",
+    "poseCount": "{count} posturas",
+    "openPose": "Abrir {name}"
+  },
+  "categories": {
+    "standing": "De pie",
+    "seated": "Sentadas",
+    "backbend": "Extensiones",
+    "balance": "Equilibrio",
+    "inversion": "Inversiones",
+    "restorative": "Restaurativas"
+  },
+  "difficulty": {
+    "beginner": "Principiante",
+    "intermediate": "Intermedio",
+    "advanced": "Avanzado"
+  },
+  "detail": {
+    "tips": "Consejos de práctica",
+    "listenPractice": "Escuchar y practicar",
+    "related": "Posturas relacionadas",
+    "hold": "Sostén predeterminado: {seconds}s",
+    "sides": "Practica ambos lados",
+    "notFound": "No se encontró esa postura.",
+    "backToLibrary": "Volver a la biblioteca"
+  },
+  "practice": {
+    "title": "Práctica",
+    "subtitle": "Elige una narración guiada o ponte a prueba con un cuestionario.",
+    "guided": "Práctica guiada",
+    "guidedHelp": "Elige una postura para oír indicaciones de entrada, sostén y salida.",
+    "quiz": "Cuestionario de nombres",
+    "quizHelp": "Mira una postura y elige el nombre correcto.",
+    "startQuiz": "Empezar cuestionario",
+    "listen": "Escuchar"
+  },
+  "quiz": {
+    "title": "Cuestionario de posturas",
+    "chooseLength": "Duración de la sesión",
+    "length5": "5 posturas",
+    "length10": "10 posturas",
+    "length20": "20 posturas",
+    "lengthAll": "Todas las posturas",
+    "start": "Comenzar",
+    "next": "Siguiente",
+    "progress": "Pregunta {current} de {total}",
+    "correct": "Correcto",
+    "incorrect": "Incorrecto"
+  },
+  "score": {
+    "title": "¡Buen trabajo!",
+    "subtitle": "Has completado esta sesión de práctica.",
+    "correct": "Correctas",
+    "incorrect": "Incorrectas",
+    "accuracy": "{percent}% de acierto",
+    "home": "Volver al inicio",
+    "retry": "Intentar de nuevo",
+    "missed": "Posturas para repasar",
+    "review": "Repasar {name}",
+    "noMissed": "Nombraste todas las posturas correctamente."
+  },
+  "progress": {
+    "title": "Progreso",
+    "empty": "Termina un cuestionario para ver tus puntuaciones aquí.",
+    "sessions": "Sesiones",
+    "bestAccuracy": "Mejor acierto",
+    "lastScore": "Última puntuación",
+    "recent": "Sesiones recientes",
+    "sessionLine": "{correct}/{total} · {accuracy}%"
+  },
+  "narrator": {
+    "title": "Escuchar y practicar",
+    "play": "Reproducir",
+    "pause": "Pausa",
+    "prev": "Paso anterior",
+    "next": "Paso siguiente",
+    "repeat": "Repetir paso",
+    "speed": "Velocidad",
+    "hold": "Sostén",
+    "left": "Lado izquierdo",
+    "right": "Lado derecho",
+    "voiceVolume": "Voz",
+    "musicVolume": "Música",
+    "musicTrack": "Música de fondo",
+    "noMusic": "Aún no hay pistas de música incluidas",
+    "usingSpeech": "Usando la voz del dispositivo",
+    "usingClips": "Reproduciendo audio del narrador",
+    "breath": "Respiración",
+    "cautions": "Precauciones",
+    "complete": "Práctica completada",
+    "steps": {
+      "intro": "Introducción",
+      "setup": "Preparación",
+      "enter": "Entrada",
+      "hold": "Sostén",
+      "breathe": "Respiración",
+      "exit": "Salida"
+    }
+  }
+}

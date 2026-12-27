@@ -1,7 +1,15 @@
 import { flushPromises, mount } from '@vue/test-utils';
 import { describe, expect, test } from 'vitest';
+import { createI18n } from 'vue-i18n';
 import { createMemoryHistory, createRouter } from 'vue-router';
 import PoseCard from '@/components/PoseCard.vue';
+import uiEn from '@/locales/ui/en.json';
+
+const i18n = createI18n({
+  legacy: false,
+  locale: 'en',
+  messages: { en: uiEn },
+});
 
 async function mountPoseCard() {
   const router = createRouter({
@@ -17,12 +25,12 @@ async function mountPoseCard() {
 
   const wrapper = mount(PoseCard, {
     props: {
-      poseId: 2,
+      poseId: 'bridge',
       poseName: 'Bridge',
       imagePath: '/posesBasic/bridge.jpg',
     },
     global: {
-      plugins: [router],
+      plugins: [router, i18n],
     },
   });
 
@@ -44,6 +52,6 @@ describe('PoseCard.vue', () => {
     await wrapper.get('.pose-card').trigger('click');
     await flushPromises();
 
-    expect(router.currentRoute.value.path).toBe('/poses/2');
+    expect(router.currentRoute.value.path).toBe('/poses/bridge');
   });
 });

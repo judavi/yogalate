@@ -1,46 +1,63 @@
 import { createRouter, createWebHistory } from '@ionic/vue-router';
-import { RouteRecordRaw } from 'vue-router';
-import WelcomeScreen from '../views/WelcomeScreen.vue'
-import StudyScreen from '../views/StudyScreen.vue'
-import PosesScreen from '../views/PosesScreen.vue'
-import ScoreScreen from '../views/ScoreScreen.vue'
-import PoseDetailScreen from '../views/PoseDetailScreen.vue'
+import type { RouteRecordRaw } from 'vue-router';
+import TabsPage from '@/views/TabsPage.vue';
 
 const routes: Array<RouteRecordRaw> = [
   {
     path: '/',
-    redirect: '/welcome'
+    redirect: '/home',
   },
   {
-    path: '/welcome',
-    name: 'Welcome',
-    component: WelcomeScreen
+    path: '/',
+    component: TabsPage,
+    children: [
+      {
+        path: 'home',
+        name: 'Home',
+        component: () => import('@/views/WelcomeScreen.vue'),
+      },
+      {
+        path: 'poses',
+        name: 'Poses',
+        component: () => import('@/views/PosesScreen.vue'),
+      },
+      {
+        path: 'poses/:id',
+        name: 'PoseDetail',
+        component: () => import('@/views/PoseDetailScreen.vue'),
+      },
+      {
+        path: 'poses/:id/practice',
+        name: 'PosePractice',
+        component: () => import('@/views/NarratorScreen.vue'),
+      },
+      {
+        path: 'practice',
+        name: 'Practice',
+        component: () => import('@/views/PracticeScreen.vue'),
+      },
+      {
+        path: 'progress',
+        name: 'Progress',
+        component: () => import('@/views/ProgressScreen.vue'),
+      },
+      {
+        path: 'study',
+        name: 'Study',
+        component: () => import('@/views/StudyScreen.vue'),
+      },
+      {
+        path: 'score',
+        name: 'Score',
+        component: () => import('@/views/ScoreScreen.vue'),
+      },
+    ],
   },
-  {
-    path: '/study',
-    name: 'Study',
-    component: StudyScreen
-  },
-  {
-    path: '/poses',
-    name: 'Poses',
-    component: PosesScreen
-  },
-  {
-    path: '/score',
-    name: 'Score',
-    component: ScoreScreen
-  },
-  {
-    path: '/poses/:id',
-    name: 'PoseDetail',
-    component: PoseDetailScreen
-  }
-]
+];
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes
-})
+  routes,
+});
 
-export default router
+export default router;

@@ -1,15 +1,15 @@
-describe('Yoga Flow', () => {
+describe('Yogalate', () => {
   it('loads the welcome screen', () => {
     cy.visit('/');
-    cy.contains('Yoga Flow');
-    cy.contains('Start Practice');
-    cy.contains('Poses Library');
+    cy.contains('Yogalate');
+    cy.contains('Start quiz');
+    cy.contains('Pose library');
   });
 
   it('opens the pose library', () => {
-    cy.visit('/welcome');
-    cy.contains('Poses Library').click();
-    cy.contains('Yoga Poses');
-    cy.contains('Bridge');
+    cy.visit('/home');
+    cy.contains('Pose library').click();
+    cy.contains('Pose library');
+    cy.contains('Navasana');
   });
 });
