@@ -6,7 +6,7 @@
       </ion-toolbar>
     </ion-header>
     <ion-content class="ion-padding">
-      <p v-if="!state.sessions.length" class="empty">{{ t('progress.empty') }}</p>
+      <p v-if="!state.sessions.length && !state.practices.length" class="empty">{{ t('progress.empty') }}</p>
       <template v-else>
         <div class="stats">
           <div>
@@ -14,23 +14,48 @@
             <span>{{ t('progress.sessions') }}</span>
           </div>
           <div>
-            <strong>{{ best }}%</strong>
+            <strong>{{ state.sessions.length ? best : 0 }}%</strong>
             <span>{{ t('progress.bestAccuracy') }}</span>
           </div>
           <div>
-            <strong>{{ state.sessions[0].accuracy }}%</strong>
-            <span>{{ t('progress.lastScore') }}</span>
+            <strong>{{ state.practices.length }}</strong>
+            <span>{{ t('progress.practices') }}</span>
+          </div>
+          <div>
+            <strong>{{ practiceMinutes }}</strong>
+            <span>{{ t('progress.practiceMinutes') }}</span>
           </div>
         </div>
-        <h2>{{ t('progress.recent') }}</h2>
-        <ion-list>
-          <ion-item v-for="session in state.sessions" :key="session.completedAt">
-            <ion-label>
-              <h3>{{ t('progress.sessionLine', { correct: session.correct, total: session.total, accuracy: session.accuracy }) }}</h3>
-              <p>{{ formatDate(session.completedAt) }}</p>
-            </ion-label>
-          </ion-item>
-        </ion-list>
+
+        <template v-if="state.practices.length">
+          <h2>{{ t('progress.recentPractices') }}</h2>
+          <ion-list>
+            <ion-item v-for="practice in state.practices" :key="practice.completedAt">
+              <ion-label>
+                <h3>
+                  {{ t('progress.practiceLine', {
+                    name: sequenceTitle(practice.sequenceId),
+                    poses: practice.posesCompleted,
+                    minutes: Math.max(1, Math.round(practice.durationSeconds / 60)),
+                  }) }}
+                </h3>
+                <p>{{ formatDate(practice.completedAt) }}</p>
+              </ion-label>
+            </ion-item>
+          </ion-list>
+        </template>
+
+        <template v-if="state.sessions.length">
+          <h2>{{ t('progress.recent') }}</h2>
+          <ion-list>
+            <ion-item v-for="session in state.sessions" :key="session.completedAt">
+              <ion-label>
+                <h3>{{ t('progress.sessionLine', { correct: session.correct, total: session.total, accuracy: session.accuracy }) }}</h3>
+                <p>{{ formatDate(session.completedAt) }}</p>
+              </ion-label>
+            </ion-item>
+          </ion-list>
+        </template>
       </template>
     </ion-content>
   </ion-page>
@@ -50,11 +75,13 @@ import {
 } from '@ionic/vue';
 import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { bestAccuracy, loadProgress, type ProgressState } from '@/services/progress';
+import { bestAccuracy, loadProgress, totalPracticeMinutes, type ProgressState } from '@/services/progress';
+import { sequenceTitle } from '@/i18n';
 
 const { t, locale } = useI18n();
-const state = ref<ProgressState>({ sessions: [] });
+const state = ref<ProgressState>({ sessions: [], practices: [] });
 const best = computed(() => bestAccuracy(state.value));
+const practiceMinutes = computed(() => totalPracticeMinutes(state.value));
 
 const formatDate = (value: string) => new Date(value).toLocaleString(locale.value);
 
@@ -72,7 +99,7 @@ onIonViewWillEnter(async () => {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 12px;
   margin-bottom: 24px;
 }

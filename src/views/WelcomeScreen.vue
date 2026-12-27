@@ -12,6 +12,26 @@
         <LanguageSelector />
       </div>
 
+      <button
+        v-if="featured && featuredContent"
+        class="featured-card"
+        type="button"
+        @click="goToFeatured"
+      >
+        <p class="featured-kicker">{{ t('home.featuredSequence') }}</p>
+        <h2>{{ featuredContent.title }}</h2>
+        <p>{{ featuredContent.goal }} · {{ t('sequences.duration', { minutes: featuredMinutes }) }}</p>
+        <div class="featured-thumbs">
+          <img
+            v-for="pose in featuredPoses"
+            :key="pose.id"
+            :src="getPoseImage(pose)"
+            :alt="poseName(pose.id)"
+          />
+        </div>
+        <span>{{ t('home.startFeatured') }}</span>
+      </button>
+
       <div class="action-buttons">
         <ion-button expand="block" class="start-button" @click="goToStudy">
           <ion-icon :icon="playOutline" slot="start"></ion-icon>
@@ -37,13 +57,24 @@
 <script setup lang="ts">
 import { IonPage, IonContent, IonButton, IonIcon } from '@ionic/vue';
 import { playOutline, libraryOutline, heartOutline, headsetOutline } from 'ionicons/icons';
+import { computed } from 'vue';
 import { useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { Browser } from '@capacitor/browser';
 import LanguageSelector from '@/components/LanguageSelector.vue';
+import { getPoseImage } from '@/data/poses';
+import { getFeaturedSequence, getSequencePoses, sequenceDurationMinutes } from '@/data/sequences';
+import { poseName, sequenceContent } from '@/i18n';
 
 const router = useRouter();
-const { t } = useI18n();
+const { t, locale } = useI18n();
+const featured = getFeaturedSequence();
+const featuredContent = computed(() => {
+  locale.value;
+  return featured ? sequenceContent(featured.id) : undefined;
+});
+const featuredPoses = computed(() => (featured ? getSequencePoses(featured).slice(0, 4) : []));
+const featuredMinutes = computed(() => (featured ? sequenceDurationMinutes(featured) : 0));
 
 const goToStudy = async () => {
   await router.push('/study');
@@ -55,6 +86,11 @@ const goToPoses = async () => {
 
 const goToPractice = async () => {
   await router.push('/practice');
+};
+
+const goToFeatured = async () => {
+  if (!featured) return;
+  await router.push(`/sequences/${featured.id}`);
 };
 
 const openSupportLink = async () => {
@@ -106,6 +142,59 @@ const openSupportLink = async () => {
   color: var(--yogalate-muted);
   margin: 0 0 16px;
   padding: 0 8px;
+}
+
+.featured-card {
+  display: block;
+  width: calc(100% - 48px);
+  margin: 8px 24px 0;
+  padding: 16px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--yogalate-surface);
+  text-align: left;
+  color: var(--ion-text-color);
+}
+
+.featured-kicker {
+  margin: 0 0 4px;
+  color: var(--ion-color-primary);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.featured-card h2 {
+  margin: 0 0 4px;
+  color: var(--ion-text-color);
+  font-size: 20px;
+}
+
+.featured-card p {
+  margin: 0 0 10px;
+  color: var(--yogalate-muted);
+}
+
+.featured-thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.featured-thumbs img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: var(--ion-card-background);
+  border-radius: 12px;
+  padding: 6px;
+}
+
+.featured-card span {
+  color: var(--ion-color-primary);
+  font-weight: 700;
 }
 
 .action-buttons {

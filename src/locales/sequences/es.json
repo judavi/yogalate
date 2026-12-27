@@ -1,0 +1,109 @@
+{
+  "morning-wake-up": {
+    "title": "Despertar matutino",
+    "description": "Un flujo suave de pie y en el suelo para despertar la columna, abrir la respiración y empezar el día con energía estable.",
+    "goal": "Energía suave",
+    "tags": ["Mañana", "Energizante", "Suave"],
+    "steps": [
+      { "transitionCue": "Siéntate con comodidad, suelta los hombros y llega con tres respiraciones fáciles." },
+      { "transitionCue": "Pasa a cuatro apoyos y redondea la espalda en el Gato al exhalar." },
+      { "transitionCue": "Inhala hacia la Vaca, elevando el pecho y alargando el abdomen." },
+      { "transitionCue": "Lleva las caderas atrás hacia el Niño y apoya la frente." },
+      { "transitionCue": "Apoya los dedos de los pies, eleva las caderas y alárgate en el Perro boca abajo." },
+      { "transitionCue": "Camina o da un paso al frente de la esterilla y quédate alto en la Montaña." },
+      { "transitionCue": "Flexiona las rodillas y siéntate en la Silla, manteniendo el pecho elevado." },
+      { "transitionCue": "Encuentra el Árbol, empezando con la pierna izquierda de apoyo." },
+      { "transitionCue": "Vuelve a la Montaña y toma una última respiración estable antes de terminar." }
+    ]
+  },
+  "sun-salutation-a": {
+    "title": "Saludo al Sol A",
+    "description": "Un Surya Namaskar A clásico con dos rondas fluidas de flexión, elevación, plancha baja, perro boca arriba y perro boca abajo.",
+    "goal": "Flujo clásico",
+    "tags": ["Surya Namaskar", "Vinyasa", "Calentamiento"],
+    "steps": [
+      { "transitionCue": "Ponte de pie al frente de la esterilla en la Montaña y establece una respiración calmada." },
+      { "transitionCue": "Exhala y flexiónate hacia delante, manteniendo la columna larga al descender." },
+      { "transitionCue": "Inhala, elévate a mitad de camino y alarga el pecho hacia delante." },
+      { "transitionCue": "Da un paso o salta atrás y baja con control a Chaturanga." },
+      { "transitionCue": "Inhala y rueda sobre los dedos de los pies hacia el Perro boca arriba." },
+      { "transitionCue": "Exhala, eleva las caderas y empuja atrás hacia el Perro boca abajo." },
+      { "transitionCue": "Da un paso o salta al frente de la esterilla y elévate a mitad de camino." },
+      { "transitionCue": "Exhala y flexiónate, dejando que la cabeza y el cuello se suelten." },
+      { "transitionCue": "Inhala para incorporarte y vuelve a la Montaña al cerrar la primera ronda." },
+      { "transitionCue": "Quédate en la Montaña y empieza la segunda ronda con una inhalación nueva." },
+      { "transitionCue": "Exhala y flexiónate de nuevo, moviéndote con la respiración." },
+      { "transitionCue": "Inhala hacia una elevación larga a mitad de camino." },
+      { "transitionCue": "Pasa atrás y baja a Chaturanga con los hombros estables." },
+      { "transitionCue": "Inhala hacia el Perro boca arriba y abre el pecho." },
+      { "transitionCue": "Exhala hacia el Perro boca abajo y toma una respiración completa." },
+      { "transitionCue": "Avanza y elévate a mitad de camino con la columna larga." },
+      { "transitionCue": "Exhala hacia la última Flexión de pie." },
+      { "transitionCue": "Súbete a la Montaña y cierra la segunda ronda con quietud." }
+    ]
+  },
+  "quick-desk-reset": {
+    "title": "Pausa rápida de escritorio",
+    "description": "Un descanso corto para cuello, espalda y caderas después de estar sentado, con ondas suaves de columna, una torsión y una flexión.",
+    "goal": "Alivio de escritorio",
+    "tags": ["Escritorio", "Cuello", "Espalda", "Caderas"],
+    "steps": [
+      { "transitionCue": "Levántate de la silla, apoya ambos pies y reajusta la postura en la Montaña." },
+      { "transitionCue": "Pasa a cuatro apoyos, o quédate de pie, y redondea la columna en el Gato." },
+      { "transitionCue": "Inhala hacia la Vaca y eleva el pecho para compensar la postura del escritorio." },
+      { "transitionCue": "Siéntate alto y gira con suavidad, empezando por el lado izquierdo." },
+      { "transitionCue": "Ponte de pie, flexiona las rodillas y siéntate en la Silla para despertar piernas y espalda." },
+      { "transitionCue": "Flexiónate hacia delante y deja caer la cabeza para soltar el cuello." },
+      { "transitionCue": "Arrodíllate hacia el Niño y descansa antes de volver al trabajo." }
+    ]
+  },
+  "strength-balance-flow": {
+    "title": "Flujo de fuerza y equilibrio",
+    "description": "Una secuencia de pie de nivel intermedio que genera calor con la Silla y la Diosa, y luego desafía el equilibrio en los Guerreros, el Águila y el Árbol.",
+    "goal": "Fuerza y equilibrio",
+    "tags": ["De pie", "Guerreros", "Equilibrio"],
+    "steps": [
+      { "transitionCue": "Ponte en la Montaña y enraíza por igual a través de ambos pies." },
+      { "transitionCue": "Flexiona las rodillas hacia la Silla y mantén el peso en los talones." },
+      { "transitionCue": "Abre los pies y desciende a la Diosa, con las rodillas alineadas sobre los dedos." },
+      { "transitionCue": "Pasa al Guerrero I, empezando con el pie izquierdo delante." },
+      { "transitionCue": "Abre las caderas y los brazos hacia el Guerrero II en el mismo lado." },
+      { "transitionCue": "Alarga hacia el Guerrero invertido y estira el costado del cuerpo." },
+      { "transitionCue": "Desplaza el peso adelante e inclínate al Guerrero III, con las caderas cuadradas." },
+      { "transitionCue": "Vuelve a estar de pie y envuélvete en el Águila, empezando con la pierna izquierda." },
+      { "transitionCue": "Encuentra el Árbol y sostén una mirada estable, empezando por la izquierda." },
+      { "transitionCue": "Regresa a la Montaña y siente la fuerza que construiste en ambos lados." }
+    ]
+  },
+  "deep-hip-hamstring": {
+    "title": "Estiramiento profundo de caderas e isquiotibiales",
+    "description": "Una secuencia sentada y reclinada para caderas e isquiotibiales, desde el Ángulo atado hasta las flexiones, la Paloma y una torsión tumbada.",
+    "goal": "Caderas e isquiotibiales",
+    "tags": ["Sentado", "Reclinado", "Flexibilidad"],
+    "steps": [
+      { "transitionCue": "Siéntate en la Postura fácil y tómate un momento para alargar la columna." },
+      { "transitionCue": "Junta las plantas de los pies y acomódate en el Ángulo atado." },
+      { "transitionCue": "Extiende las piernas hacia delante y flexiónate desde las caderas en la Pinza sentada." },
+      { "transitionCue": "Abre las piernas y flexiona el torso hacia el Estiramiento sentado con piernas abiertas." },
+      { "transitionCue": "Pasa al abdomen o a cuatro apoyos y entra en la Paloma por el lado izquierdo." },
+      { "transitionCue": "Túmbate boca arriba y acerca las rodillas para el Bebé feliz." },
+      { "transitionCue": "Mantén los hombros pesados y gira las rodillas hacia la izquierda." },
+      { "transitionCue": "Empuja atrás hacia el Niño y descansa las caderas después del estiramiento." }
+    ]
+  },
+  "evening-wind-down": {
+    "title": "Cierre nocturno",
+    "description": "Una práctica restaurativa de noche que suaviza la columna, libera las caderas y termina en un Savasana más largo.",
+    "goal": "Cierre restaurativo",
+    "tags": ["Noche", "Restaurativa", "Savasana"],
+    "steps": [
+      { "transitionCue": "Arrodíllate y pliega hacia el Niño, dejando que el día se asiente." },
+      { "transitionCue": "Pasa a cuatro apoyos y redondea despacio en el Gato." },
+      { "transitionCue": "Inhala hacia la Vaca y mantén el movimiento pequeño y fácil." },
+      { "transitionCue": "Siéntate y flexiónate hacia delante, soltando la parte posterior de las piernas." },
+      { "transitionCue": "Túmbate y balancéate con suavidad en el Bebé feliz." },
+      { "transitionCue": "Extiéndete en una Torsión tumbada, empezando con las rodillas hacia la izquierda." },
+      { "transitionCue": "Estira las piernas, cierra los ojos y descansa en Savasana." }
+    ]
+  }
+}

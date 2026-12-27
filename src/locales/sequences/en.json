@@ -1,0 +1,109 @@
+{
+  "morning-wake-up": {
+    "title": "Morning Wake-Up",
+    "description": "A gentle standing and floor flow to wake the spine, open the breath, and start the day with steady energy.",
+    "goal": "Gentle energy",
+    "tags": ["Morning", "Energizing", "Gentle"],
+    "steps": [
+      { "transitionCue": "Sit comfortably, soften your shoulders, and arrive with three easy breaths." },
+      { "transitionCue": "Come to hands and knees and round through Cat as you exhale." },
+      { "transitionCue": "Inhale into Cow, lifting the chest and lengthening the belly." },
+      { "transitionCue": "Sink the hips back to Child’s Pose and rest the forehead down." },
+      { "transitionCue": "Tuck the toes, lift the hips, and lengthen into Downward-Facing Dog." },
+      { "transitionCue": "Walk or step to the front of the mat and stand tall in Mountain." },
+      { "transitionCue": "Bend the knees and sit back into Chair, keeping the chest lifted." },
+      { "transitionCue": "Find Tree Pose, starting on the left standing leg." },
+      { "transitionCue": "Return to Mountain and take a final steady breath before you finish." }
+    ]
+  },
+  "sun-salutation-a": {
+    "title": "Sun Salutation A",
+    "description": "A classic Surya Namaskar A with two smooth rounds of fold, lift, low plank, upward dog, and downward dog.",
+    "goal": "Classic flow",
+    "tags": ["Surya Namaskar", "Vinyasa", "Warm-up"],
+    "steps": [
+      { "transitionCue": "Stand at the front of the mat in Mountain and set a calm breath." },
+      { "transitionCue": "Exhale and fold forward, keeping a long spine as you descend." },
+      { "transitionCue": "Inhale, lift halfway, and lengthen the chest forward." },
+      { "transitionCue": "Step or jump back and lower with control into Chaturanga." },
+      { "transitionCue": "Inhale and roll over the toes into Upward-Facing Dog." },
+      { "transitionCue": "Exhale, lift the hips, and press back to Downward-Facing Dog." },
+      { "transitionCue": "Step or jump to the front of the mat and lift halfway." },
+      { "transitionCue": "Exhale and fold, letting the head and neck release." },
+      { "transitionCue": "Inhale to stand and return to Mountain for the first round." },
+      { "transitionCue": "Stay in Mountain and begin the second round with a fresh inhale." },
+      { "transitionCue": "Exhale and fold forward again, moving with the breath." },
+      { "transitionCue": "Inhale to a long halfway lift." },
+      { "transitionCue": "Move back and lower into Chaturanga with steady shoulders." },
+      { "transitionCue": "Inhale into Upward-Facing Dog and open the chest." },
+      { "transitionCue": "Exhale to Downward-Facing Dog and take a full breath." },
+      { "transitionCue": "Come forward and lift halfway with a long spine." },
+      { "transitionCue": "Exhale into the final Standing Forward Fold." },
+      { "transitionCue": "Rise to Mountain and close the second round with stillness." }
+    ]
+  },
+  "quick-desk-reset": {
+    "title": "Quick Desk Reset",
+    "description": "A short break for neck, back, and hips after sitting, with easy spinal waves, a twist, and a fold.",
+    "goal": "Desk relief",
+    "tags": ["Desk", "Neck", "Back", "Hips"],
+    "steps": [
+      { "transitionCue": "Stand up from your chair, plant both feet, and reset your posture in Mountain." },
+      { "transitionCue": "Come to hands and knees, or stay standing, and round the spine in Cat." },
+      { "transitionCue": "Inhale into Cow and lift the chest to counter the desk slump." },
+      { "transitionCue": "Sit tall and twist gently, beginning with the left side." },
+      { "transitionCue": "Stand, bend the knees, and sit into Chair to wake the legs and back." },
+      { "transitionCue": "Fold forward and let the head hang heavy to release the neck." },
+      { "transitionCue": "Kneel back into Child’s Pose and rest before you return to work." }
+    ]
+  },
+  "strength-balance-flow": {
+    "title": "Strength & Balance Flow",
+    "description": "An intermediate standing sequence that builds heat through Chair and Goddess, then challenges balance in the Warrior poses, Eagle, and Tree.",
+    "goal": "Strength and balance",
+    "tags": ["Standing", "Warriors", "Balance"],
+    "steps": [
+      { "transitionCue": "Stand in Mountain and root down evenly through both feet." },
+      { "transitionCue": "Bend the knees into Chair and keep the weight in the heels." },
+      { "transitionCue": "Step the feet wide and sink into Goddess with the knees tracking over the toes." },
+      { "transitionCue": "Come to Warrior I, starting with the left foot forward." },
+      { "transitionCue": "Open the hips and arms into Warrior II on the same side." },
+      { "transitionCue": "Reach back into Reverse Warrior and lengthen the side body." },
+      { "transitionCue": "Shift forward and tip into Warrior III, keeping the hips square." },
+      { "transitionCue": "Return to standing and wrap into Eagle, starting with the left leg." },
+      { "transitionCue": "Find Tree Pose and hold a steady gaze, beginning on the left." },
+      { "transitionCue": "Come back to Mountain and feel the strength you built on both sides." }
+    ]
+  },
+  "deep-hip-hamstring": {
+    "title": "Deep Hip & Hamstring Stretch",
+    "description": "A seated and reclined stretch sequence for the hips and hamstrings, moving from Bound Angle into folds, Pigeon, and a supine twist.",
+    "goal": "Hips and hamstrings",
+    "tags": ["Seated", "Reclined", "Flexibility"],
+    "steps": [
+      { "transitionCue": "Sit in Easy Pose and take a moment to lengthen the spine." },
+      { "transitionCue": "Bring the soles of the feet together and settle into Bound Angle." },
+      { "transitionCue": "Extend the legs forward and fold from the hips in Seated Forward Fold." },
+      { "transitionCue": "Open the legs wide and hinge forward into Seated Straddle." },
+      { "transitionCue": "Come onto the belly or hands and knees and enter Pigeon on the left." },
+      { "transitionCue": "Lie on your back and draw the knees in for Happy Baby." },
+      { "transitionCue": "Keep the shoulders heavy and twist the knees to the left." },
+      { "transitionCue": "Press back to Child’s Pose and rest the hips after the stretch." }
+    ]
+  },
+  "evening-wind-down": {
+    "title": "Evening Wind-Down",
+    "description": "A restorative evening practice that softens the spine, releases the hips, and finishes in a longer Savasana.",
+    "goal": "Restorative close",
+    "tags": ["Evening", "Restorative", "Savasana"],
+    "steps": [
+      { "transitionCue": "Kneel and fold into Child’s Pose, letting the day settle." },
+      { "transitionCue": "Come to hands and knees and round slowly through Cat." },
+      { "transitionCue": "Inhale into Cow and keep the movement small and easy." },
+      { "transitionCue": "Sit and fold forward, releasing the back of the legs." },
+      { "transitionCue": "Lie down and rock gently in Happy Baby." },
+      { "transitionCue": "Extend into a Supine Twist, starting with the knees dropping left." },
+      { "transitionCue": "Straighten the legs, close the eyes, and rest in Savasana." }
+    ]
+  }
+}

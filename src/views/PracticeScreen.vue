@@ -9,6 +9,16 @@
       <p class="subtitle">{{ t('practice.subtitle') }}</p>
 
       <section class="panel">
+        <h2>{{ t('practice.sequences') }}</h2>
+        <p>{{ t('practice.sequencesHelp') }}</p>
+        <SequenceCard
+          v-for="sequence in sequences"
+          :key="sequence.id"
+          :sequence="sequence"
+        />
+      </section>
+
+      <section class="panel">
         <h2>{{ t('practice.quiz') }}</h2>
         <p>{{ t('practice.quizHelp') }}</p>
         <ion-button expand="block" class="primary-button" @click="router.push('/study')">
@@ -57,7 +67,9 @@ import {
 import { useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { poses, getPoseImage } from '@/data/poses';
+import { sequences } from '@/data/sequences';
 import { poseName } from '@/i18n';
+import SequenceCard from '@/components/SequenceCard.vue';
 
 const router = useRouter();
 const { t, locale } = useI18n();

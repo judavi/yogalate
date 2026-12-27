@@ -1,0 +1,104 @@
+[
+  {
+    "id": "morning-wake-up",
+    "difficulty": "beginner",
+    "goal": "energize",
+    "featured": true,
+    "steps": [
+      { "poseId": "easy", "holdSeconds": 20 },
+      { "poseId": "cat", "holdSeconds": 12 },
+      { "poseId": "cow", "holdSeconds": 12 },
+      { "poseId": "child", "holdSeconds": 20 },
+      { "poseId": "downward-facing-dog", "holdSeconds": 20 },
+      { "poseId": "mountain", "holdSeconds": 15 },
+      { "poseId": "chair", "holdSeconds": 20 },
+      { "poseId": "tree", "holdSeconds": 15, "sides": true },
+      { "poseId": "mountain", "holdSeconds": 15 }
+    ]
+  },
+  {
+    "id": "sun-salutation-a",
+    "difficulty": "intermediate",
+    "goal": "classic",
+    "steps": [
+      { "poseId": "mountain", "holdSeconds": 6, "sides": false },
+      { "poseId": "standing-forward-fold", "holdSeconds": 8, "sides": false },
+      { "poseId": "halfway-lift", "holdSeconds": 5, "sides": false },
+      { "poseId": "chaturanga", "holdSeconds": 5, "sides": false },
+      { "poseId": "upward-facing-dog", "holdSeconds": 5, "sides": false },
+      { "poseId": "downward-facing-dog", "holdSeconds": 8, "sides": false },
+      { "poseId": "halfway-lift", "holdSeconds": 5, "sides": false },
+      { "poseId": "standing-forward-fold", "holdSeconds": 8, "sides": false },
+      { "poseId": "mountain", "holdSeconds": 6, "sides": false },
+      { "poseId": "mountain", "holdSeconds": 6, "sides": false },
+      { "poseId": "standing-forward-fold", "holdSeconds": 8, "sides": false },
+      { "poseId": "halfway-lift", "holdSeconds": 5, "sides": false },
+      { "poseId": "chaturanga", "holdSeconds": 5, "sides": false },
+      { "poseId": "upward-facing-dog", "holdSeconds": 5, "sides": false },
+      { "poseId": "downward-facing-dog", "holdSeconds": 8, "sides": false },
+      { "poseId": "halfway-lift", "holdSeconds": 5, "sides": false },
+      { "poseId": "standing-forward-fold", "holdSeconds": 8, "sides": false },
+      { "poseId": "mountain", "holdSeconds": 6, "sides": false }
+    ]
+  },
+  {
+    "id": "quick-desk-reset",
+    "difficulty": "beginner",
+    "goal": "relief",
+    "steps": [
+      { "poseId": "mountain", "holdSeconds": 12 },
+      { "poseId": "cat", "holdSeconds": 10 },
+      { "poseId": "cow", "holdSeconds": 10 },
+      { "poseId": "seated-spinal-twist", "holdSeconds": 12, "sides": true },
+      { "poseId": "chair", "holdSeconds": 15 },
+      { "poseId": "standing-forward-fold", "holdSeconds": 15 },
+      { "poseId": "child", "holdSeconds": 20 }
+    ]
+  },
+  {
+    "id": "strength-balance-flow",
+    "difficulty": "intermediate",
+    "goal": "strength",
+    "steps": [
+      { "poseId": "mountain", "holdSeconds": 20 },
+      { "poseId": "chair", "holdSeconds": 25 },
+      { "poseId": "goddess", "holdSeconds": 25 },
+      { "poseId": "warrior-1", "holdSeconds": 25, "sides": true },
+      { "poseId": "warrior-2", "holdSeconds": 25, "sides": true },
+      { "poseId": "reverse-warrior", "holdSeconds": 15, "sides": true },
+      { "poseId": "warrior-3", "holdSeconds": 15, "sides": true },
+      { "poseId": "eagle", "holdSeconds": 12, "sides": true },
+      { "poseId": "tree", "holdSeconds": 25, "sides": true },
+      { "poseId": "mountain", "holdSeconds": 20 }
+    ]
+  },
+  {
+    "id": "deep-hip-hamstring",
+    "difficulty": "intermediate",
+    "goal": "flexibility",
+    "steps": [
+      { "poseId": "easy", "holdSeconds": 20 },
+      { "poseId": "bound-angle", "holdSeconds": 40 },
+      { "poseId": "seated-forward-fold", "holdSeconds": 40 },
+      { "poseId": "seated-straddle", "holdSeconds": 40 },
+      { "poseId": "pigeon", "holdSeconds": 30, "sides": true },
+      { "poseId": "happy-baby", "holdSeconds": 40 },
+      { "poseId": "supine-twist", "holdSeconds": 30, "sides": true },
+      { "poseId": "child", "holdSeconds": 30 }
+    ]
+  },
+  {
+    "id": "evening-wind-down",
+    "difficulty": "beginner",
+    "goal": "restore",
+    "steps": [
+      { "poseId": "child", "holdSeconds": 30 },
+      { "poseId": "cat", "holdSeconds": 12 },
+      { "poseId": "cow", "holdSeconds": 12 },
+      { "poseId": "seated-forward-fold", "holdSeconds": 30 },
+      { "poseId": "happy-baby", "holdSeconds": 40 },
+      { "poseId": "supine-twist", "holdSeconds": 25, "sides": true },
+      { "poseId": "savasana", "holdSeconds": 110 }
+    ]
+  }
+]

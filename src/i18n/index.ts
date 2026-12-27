@@ -3,6 +3,7 @@ import { Preferences } from '@capacitor/preferences';
 import uiEn from '@/locales/ui/en.json';
 import uiEs from '@/locales/ui/es.json';
 import type { PoseContentMap } from '@/types/pose';
+import type { SequenceContent, SequenceContentMap } from '@/types/sequence';
 
 export const SUPPORTED_LOCALES = ['en', 'es'] as const;
 export type AppLocale = (typeof SUPPORTED_LOCALES)[number];
@@ -13,6 +14,7 @@ const NAME_MODE_KEY = 'yogalate.nameMode';
 export type NameMode = 'sanskrit' | 'localized';
 
 const poseMessages: Partial<Record<AppLocale, PoseContentMap>> = {};
+const sequenceMessages: Partial<Record<AppLocale, SequenceContentMap>> = {};
 
 export const i18n = createI18n({
   legacy: false,
@@ -48,6 +50,19 @@ export function getPoseMessages(locale: AppLocale = currentLocale()): PoseConten
   return poseMessages[locale] ?? poseMessages.en ?? {};
 }
 
+export async function loadSequenceMessages(locale: AppLocale): Promise<SequenceContentMap> {
+  if (sequenceMessages[locale]) return sequenceMessages[locale] as SequenceContentMap;
+  const loaded = locale === 'es'
+    ? await import('@/locales/sequences/es.json')
+    : await import('@/locales/sequences/en.json');
+  sequenceMessages[locale] = loaded.default as SequenceContentMap;
+  return sequenceMessages[locale] as SequenceContentMap;
+}
+
+export function getSequenceMessages(locale: AppLocale = currentLocale()): SequenceContentMap {
+  return sequenceMessages[locale] ?? sequenceMessages.en ?? {};
+}
+
 export function currentLocale(): AppLocale {
   const locale = i18n.global.locale.value;
   return isAppLocale(locale) ? locale : 'en';
@@ -60,6 +75,8 @@ export function applyDocumentLang(locale: AppLocale): void {
 export async function setLocale(locale: AppLocale): Promise<void> {
   await loadPoseMessages('en');
   await loadPoseMessages(locale);
+  await loadSequenceMessages('en');
+  await loadSequenceMessages(locale);
   i18n.global.locale.value = locale;
   applyDocumentLang(locale);
   await Preferences.set({ key: LOCALE_KEY, value: locale });
@@ -89,4 +106,22 @@ export function poseContent(poseId: string, locale: AppLocale = currentLocale())
 
 export function poseName(poseId: string, locale: AppLocale = currentLocale()): string {
   return poseContent(poseId, locale)?.name ?? poseId;
+}
+
+export function sequenceContent(sequenceId: string, locale: AppLocale = currentLocale()): SequenceContent | undefined {
+  const localized = getSequenceMessages(locale)[sequenceId];
+  const fallback = getSequenceMessages('en')[sequenceId];
+  return localized ?? fallback;
+}
+
+export function sequenceTitle(sequenceId: string, locale: AppLocale = currentLocale()): string {
+  return sequenceContent(sequenceId, locale)?.title ?? sequenceId;
+}
+
+export function sequenceTransitionCue(
+  sequenceId: string,
+  stepIndex: number,
+  locale: AppLocale = currentLocale(),
+): string {
+  return sequenceContent(sequenceId, locale)?.steps[stepIndex]?.transitionCue ?? '';
 }
