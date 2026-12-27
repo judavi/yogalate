@@ -1,10 +1,21 @@
-import { mount } from '@vue/test-utils'
-import HomePage from '@/views/HomePage.vue'
-import { describe, expect, test } from 'vitest'
+import { describe, expect, test } from 'vitest';
+import yogaData from '@/data/yogaData.json';
 
-describe('HomePage.vue', () => {
-  test('renders home vue', () => {
-    const wrapper = mount(HomePage)
-    expect(wrapper.text()).toMatch('Ready to create an app?')
-  })
-})
+describe('yoga pose catalog', () => {
+  test('contains pose entries with the fields the UI expects', () => {
+    expect(yogaData.length).toBeGreaterThan(0);
+
+    for (const pose of yogaData) {
+      expect(pose.english_name).toBeTruthy();
+      expect(pose.sanskrit_name).toBeTruthy();
+      expect(pose.image_name).toMatch(/\.jpg$/);
+      expect(Array.isArray(pose.cues)).toBe(true);
+      expect(pose.cues.length).toBeGreaterThan(0);
+    }
+  });
+
+  test('uses unique English pose names', () => {
+    const names = yogaData.map((pose) => pose.english_name);
+    expect(new Set(names).size).toBe(names.length);
+  });
+});
