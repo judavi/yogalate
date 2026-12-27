@@ -33,9 +33,10 @@ function compare(label, leftPath, rightPath) {
 
 const uiOk = compare('UI strings', 'src/locales/ui/en.json', 'src/locales/ui/es.json');
 const posesOk = compare('pose content', 'src/locales/poses/en.json', 'src/locales/poses/es.json');
+const sequencesOk = compare('sequence content', 'src/locales/sequences/en.json', 'src/locales/sequences/es.json');
 
-if (!uiOk || !posesOk) {
+if (!uiOk || !posesOk || !sequencesOk) {
   process.exit(1);
 }
 
-console.log('i18n key parity check passed for en/es UI and pose files.');
+console.log('i18n key parity check passed for en/es UI, pose, and sequence files.');

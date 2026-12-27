@@ -3,6 +3,8 @@ import uiEn from '@/locales/ui/en.json';
 import uiEs from '@/locales/ui/es.json';
 import posesEn from '@/locales/poses/en.json';
 import posesEs from '@/locales/poses/es.json';
+import sequencesEn from '@/locales/sequences/en.json';
+import sequencesEs from '@/locales/sequences/es.json';
 
 function flatten(value: unknown, prefix = ''): string[] {
   if (Array.isArray(value)) {
@@ -23,5 +25,9 @@ describe('i18n parity', () => {
 
   test('pose content keys match between English and Spanish', () => {
     expect(flatten(posesEn).sort()).toEqual(flatten(posesEs).sort());
+  });
+
+  test('sequence content keys match between English and Spanish', () => {
+    expect(flatten(sequencesEn).sort()).toEqual(flatten(sequencesEs).sort());
   });
 });

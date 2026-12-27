@@ -44,16 +44,21 @@ export interface SpeechAdapter {
   resume(): void;
 }
 
-export interface AudioEngineOptions {
-  locale: AppLocale;
+export interface AudioEnginePoseConfig {
   poseId: string;
   steps: NarratorStep[];
   holdSeconds: number;
   sides: boolean;
+}
+
+export interface AudioEngineOptions extends AudioEnginePoseConfig {
+  locale: AppLocale;
   fetchJson?: (url: string) => Promise<unknown>;
   createAudio?: (src: string) => HTMLAudioElement;
   speech?: SpeechAdapter;
   onChange?: (snapshot: NarratorSnapshot) => void;
+  onComplete?: () => void;
+  keepMusicOnComplete?: boolean;
 }
 
 const defaultFetchJson = async (url: string) => {
@@ -105,18 +110,28 @@ export class AudioEngine {
   private narratorAudio: HTMLAudioElement | null = null;
   private musicAudio: HTMLAudioElement | null = null;
   private clip: NarratorClipEntry | null = null;
+  private narratorManifest: NarratorManifest | null = null;
   private musicTracks: MusicTrack[] = [];
   private holdTimer: number | null = null;
   private fadeTimer: number | null = null;
   private speaking = false;
   private disposed = false;
+  private cueWaiters: Array<() => void> = [];
   private speech: SpeechAdapter;
+  private poseId: string;
+  private steps: NarratorStep[];
+  private holdSeconds: number;
+  private sides: boolean;
   private visibilityHandler = () => {
     if (document.hidden) this.pause();
   };
 
   constructor(private readonly options: AudioEngineOptions) {
     this.speech = options.speech ?? createWebSpeechAdapter();
+    this.poseId = options.poseId;
+    this.steps = options.steps;
+    this.holdSeconds = options.holdSeconds;
+    this.sides = options.sides;
     this.snapshot = createNarratorSnapshot({
       side: options.sides ? 'left' : null,
     });
@@ -136,7 +151,8 @@ export class AudioEngine {
     const musicManifest = await fetchJson('/audio/music/manifest.json');
 
     if (isNarratorManifest(narratorManifest)) {
-      this.clip = narratorManifest.poses[this.options.poseId] ?? null;
+      this.narratorManifest = narratorManifest;
+      this.clip = narratorManifest.poses[this.poseId] ?? null;
     }
     if (isMusicManifest(musicManifest)) {
       this.musicTracks = musicManifest.tracks;
@@ -174,6 +190,52 @@ export class AudioEngine {
     this.emit();
   }
 
+  async loadPose(config: AudioEnginePoseConfig): Promise<void> {
+    this.stopCue();
+    this.poseId = config.poseId;
+    this.steps = config.steps;
+    this.holdSeconds = config.holdSeconds;
+    this.sides = config.sides;
+    this.clip = this.narratorManifest?.poses[config.poseId] ?? null;
+    if (this.narratorAudio) {
+      this.narratorAudio.pause();
+      this.narratorAudio = null;
+    }
+    const preserved = {
+      speed: this.snapshot.speed,
+      voiceVolume: this.snapshot.voiceVolume,
+      musicVolume: this.snapshot.musicVolume,
+      musicTrackId: this.snapshot.musicTrackId,
+    };
+    this.snapshot = createNarratorSnapshot({
+      ...preserved,
+      side: config.sides ? 'left' : null,
+      usingSpeechFallback: !this.clip,
+    });
+    this.emit();
+  }
+
+  async speakCue(text: string): Promise<void> {
+    if (this.disposed || !text) return;
+    this.stopCue();
+    this.snapshot.status = 'playing';
+    this.emit();
+    await this.startMusicIfNeeded();
+    await new Promise<void>((resolve) => {
+      this.cueWaiters.push(resolve);
+      this.setSpeaking(true);
+      this.speech.speak(text, {
+        lang: this.options.locale === 'es' ? 'es-ES' : 'en-US',
+        rate: this.snapshot.speed,
+        volume: this.snapshot.voiceVolume,
+        onend: () => {
+          this.setSpeaking(false);
+          this.resolveCueWaiters();
+        },
+      });
+    });
+  }
+
   async resume(): Promise<void> {
     this.snapshot.status = this.snapshot.holdRemaining > 0 ? 'holding' : 'playing';
     this.emit();
@@ -193,7 +255,7 @@ export class AudioEngine {
 
   async next(): Promise<void> {
     this.stopCue();
-    const next = nextStepIndex(this.snapshot.stepIndex, this.options.steps.length);
+    const next = nextStepIndex(this.snapshot.stepIndex, this.steps.length);
     if (next === 'complete') {
       await this.finishOrSwitchSide();
       return;
@@ -264,6 +326,7 @@ export class AudioEngine {
     this.stopMusic();
     this.clearHoldTimer();
     this.clearFadeTimer();
+    this.resolveCueWaiters();
     if (typeof document !== 'undefined') {
       document.removeEventListener('visibilitychange', this.visibilityHandler);
     }
@@ -274,7 +337,7 @@ export class AudioEngine {
   }
 
   private currentStep(): NarratorStep {
-    return this.options.steps[this.snapshot.stepIndex];
+    return this.steps[this.snapshot.stepIndex];
   }
 
   private async playCurrentStep(): Promise<void> {
@@ -307,7 +370,7 @@ export class AudioEngine {
           (item) => this.narratorAudio!.currentTime >= item.start && this.narratorAudio!.currentTime < item.end,
         );
         if (active) {
-          const index = this.options.steps.findIndex((step) => step.id === active.id);
+          const index = this.steps.findIndex((step) => step.id === active.id);
           if (index >= 0 && index !== this.snapshot.stepIndex) {
             this.snapshot.stepIndex = index;
             this.emit();
@@ -346,7 +409,7 @@ export class AudioEngine {
     const stepId = stepIdAt(this.snapshot.stepIndex);
     if (shouldHoldAfterStep(stepId)) {
       this.snapshot.status = 'holding';
-      this.snapshot.holdRemaining = this.options.holdSeconds;
+      this.snapshot.holdRemaining = this.holdSeconds;
       this.emit();
       this.startHoldCountdown();
       return;
@@ -369,8 +432,8 @@ export class AudioEngine {
   }
 
   private async finishOrSwitchSide(): Promise<void> {
-    const side = nextSide(this.snapshot.side, this.options.sides);
-    if (side !== 'done' && this.options.sides && this.snapshot.side === 'left') {
+    const side = nextSide(this.snapshot.side, this.sides);
+    if (side !== 'done' && this.sides && this.snapshot.side === 'left') {
       this.snapshot.side = 'right';
       this.snapshot.stepIndex = 0;
       this.snapshot.status = 'playing';
@@ -380,8 +443,9 @@ export class AudioEngine {
     }
     this.snapshot.status = 'completed';
     this.snapshot.holdRemaining = 0;
-    this.stopMusic();
+    if (!this.options.keepMusicOnComplete) this.stopMusic();
     this.emit();
+    this.options.onComplete?.();
   }
 
   private stopCue(): void {
@@ -389,6 +453,13 @@ export class AudioEngine {
     this.speech.cancel();
     this.clearHoldTimer();
     this.setSpeaking(false);
+    this.resolveCueWaiters();
+  }
+
+  private resolveCueWaiters(): void {
+    const waiters = this.cueWaiters;
+    this.cueWaiters = [];
+    waiters.forEach((resolve) => resolve());
   }
 
   private async startMusicIfNeeded(): Promise<void> {

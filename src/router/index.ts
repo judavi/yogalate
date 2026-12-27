@@ -37,6 +37,16 @@ const routes: Array<RouteRecordRaw> = [
         component: () => import('@/views/PracticeScreen.vue'),
       },
       {
+        path: 'sequences/:id',
+        name: 'SequencePreview',
+        component: () => import('@/views/SequencePreviewScreen.vue'),
+      },
+      {
+        path: 'sequences/:id/play',
+        name: 'SequencePlayer',
+        component: () => import('@/views/SequencePlayerScreen.vue'),
+      },
+      {
         path: 'progress',
         name: 'Progress',
         component: () => import('@/views/ProgressScreen.vue'),
