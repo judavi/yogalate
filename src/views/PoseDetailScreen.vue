@@ -107,10 +107,6 @@ onMounted(() => {
 const goBack = async () => {
   await router.replace('/poses');
 };
-
-const goToStudy = async () => {
-  await router.replace('/study');
-};
 </script>
 
 <style scoped>

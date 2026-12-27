@@ -80,7 +80,6 @@ const route = useRoute();
 const router = useRouter();
 
 // Get data from query parameters instead of params
-const totalPoses = Number(route.query.totalPoses || 0);
 const correctAnswers = Number(route.query.correctAnswers || 0);
 const wrongAnswers = Number(route.query.wrongAnswers || 0);
 
