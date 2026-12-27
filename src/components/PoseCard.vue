@@ -1,27 +1,35 @@
 <template>
-  <div class="pose-card" @click="goToDetail">
+  <button
+    class="pose-card"
+    type="button"
+    :aria-label="ariaLabel"
+    @click="goToDetail"
+  >
     <div class="image-container">
-      <div class="image-wrapper">
-        <img :src="imagePath" :alt="poseName" class="pose-image"/>
-      </div>
+      <img :src="imagePath" :alt="poseName" class="pose-image" />
     </div>
     <h3 class="pose-name">{{ poseName }}</h3>
-  </div>
+  </button>
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue';
 import { useRouter } from 'vue-router';
+import { useI18n } from 'vue-i18n';
 
 const props = defineProps<{
-  poseId: number;
+  poseId: string;
   poseName: string;
   imagePath: string;
 }>();
 
 const router = useRouter();
+const { t } = useI18n();
+
+const ariaLabel = computed(() => t('library.openPose', { name: props.poseName }));
 
 const goToDetail = async () => {
-  await router.replace(`/poses/${props.poseId}`);
+  await router.push(`/poses/${props.poseId}`);
 };
 </script>
 
@@ -29,51 +37,46 @@ const goToDetail = async () => {
 .pose-card {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  margin: 8px;
+  align-items: stretch;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
   cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+  color: var(--ion-text-color);
 }
 
-.pose-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+.pose-card:focus-visible {
+  outline: 2px solid var(--ion-color-primary);
+  outline-offset: 3px;
+  border-radius: 16px;
 }
 
 .image-container {
-  background: white;
+  background: var(--ion-card-background, var(--ion-background-color));
   border-radius: 20px;
-  padding: 16px;
+  padding: 12px;
   width: 100%;
   aspect-ratio: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-}
-
-.image-wrapper {
-  width: 80%;
-  height: 60px;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .pose-image {
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
+  width: 100%;
   height: 100%;
   object-fit: contain;
 }
 
 .pose-name {
-  margin-top: 12px;
+  margin: 10px 4px 0;
   font-size: 14px;
-  font-weight: 500;
-  color: #000;
-  text-align: center;
+  font-weight: 600;
+  color: var(--ion-text-color);
+  line-height: 1.3;
 }
-</style> 
+</style>

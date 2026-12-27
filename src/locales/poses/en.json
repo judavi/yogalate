@@ -1,0 +1,924 @@
+{
+  "balancing-table": {
+    "name": "Balancing Table",
+    "cues": [
+      "Keep your chest broad and open",
+      "Allow your shoulder blades to stay broad and open across the top of your back"
+    ],
+    "narrator": {
+      "intro": "Balancing Table, also called Dandayamna Bharmanasana, is a balancing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Balancing Table. Soften your face and find a steady breath.",
+        "enter": "Move into Balancing Table with control. Keep your chest broad and open.",
+        "hold": "Hold Balancing Table. Keep your chest broad and open Allow your shoulder blades to stay broad and open across the top of your back",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Balancing Table slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "bridge": {
+    "name": "Bridge",
+    "cues": [
+      "Press your feet into your mat",
+      "Draw your knees in the same direction as your toes"
+    ],
+    "narrator": {
+      "intro": "Bridge, also called Setu Bandha Sarvangasana, is a backbend pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Bridge. Soften your face and find a steady breath.",
+        "enter": "Move into Bridge with control. Press your feet into your mat.",
+        "hold": "Hold Bridge. Press your feet into your mat Draw your knees in the same direction as your toes",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Bridge slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "boat": {
+    "name": "Boat",
+    "cues": [
+      "Keep the chest lifted and open",
+      "Back is straight",
+      "Engage the quad muscles"
+    ],
+    "narrator": {
+      "intro": "Boat, also called Navasana, is a seated pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Boat. Soften your face and find a steady breath.",
+        "enter": "Move into Boat with control. Keep the chest lifted and open.",
+        "hold": "Hold Boat. Keep the chest lifted and open Back is straight Engage the quad muscles",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Boat slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "bound-angle": {
+    "name": "Bound Angle",
+    "cues": [
+      "Pull your heels in towards your pelvis",
+      "Draw your chest closer towards your feet"
+    ],
+    "narrator": {
+      "intro": "Bound Angle, also called Baddha Konasana, is a seated pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Bound Angle. Soften your face and find a steady breath.",
+        "enter": "Move into Bound Angle with control. Pull your heels in towards your pelvis.",
+        "hold": "Hold Bound Angle. Pull your heels in towards your pelvis Draw your chest closer towards your feet",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Bound Angle slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "bow": {
+    "name": "Bow",
+    "cues": [
+      "Keep your chest reaching up and forwards",
+      "Lengthen your spine to avoid compression in the lower back"
+    ],
+    "narrator": {
+      "intro": "Bow, also called Dhanurasana, is a backbend pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Bow. Soften your face and find a steady breath.",
+        "enter": "Move into Bow with control. Keep your chest reaching up and forwards.",
+        "hold": "Hold Bow. Keep your chest reaching up and forwards Lengthen your spine to avoid compression in the lower back",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Bow slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "camel": {
+    "name": "Camel",
+    "cues": [
+      "Lift your chest and upper torso upwards",
+      "Reach back for your ankles or feet"
+    ],
+    "narrator": {
+      "intro": "Camel, also called Ustrasana, is a backbend pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Camel. Soften your face and find a steady breath.",
+        "enter": "Move into Camel with control. Lift your chest and upper torso upwards.",
+        "hold": "Hold Camel. Lift your chest and upper torso upwards Reach back for your ankles or feet",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Camel slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "cat": {
+    "name": "Cat",
+    "cues": [
+      "Draw the belly into the spine",
+      "Push down through the fingers and palms as you pull the spine toward the sky"
+    ],
+    "narrator": {
+      "intro": "Cat, also called Marjaryasana, is a seated pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Cat. Soften your face and find a steady breath.",
+        "enter": "Move into Cat with control. Draw the belly into the spine.",
+        "hold": "Hold Cat. Draw the belly into the spine Push down through the fingers and palms as you pull the spine toward the sky",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Cat slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "chair": {
+    "name": "Chair",
+    "cues": [
+      "Squeeze the thighs together",
+      "Keep most of your weight in your heels"
+    ],
+    "narrator": {
+      "intro": "Chair, also called Utkatasana, is a standing pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Chair. Soften your face and find a steady breath.",
+        "enter": "Move into Chair with control. Squeeze the thighs together.",
+        "hold": "Hold Chair. Squeeze the thighs together Keep most of your weight in your heels",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Chair slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "chaturanga": {
+    "name": "Low Push-up",
+    "cues": [
+      "Keep the shoulders above the elbows",
+      "Fully engage your leg muscles"
+    ],
+    "narrator": {
+      "intro": "Low Push-up, also called Chaturanga Dandasana, is a standing pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Low Push-up. Soften your face and find a steady breath.",
+        "enter": "Move into Low Push-up with control. Keep the shoulders above the elbows.",
+        "hold": "Hold Low Push-up. Keep the shoulders above the elbows Fully engage your leg muscles",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Low Push-up slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "child": {
+    "name": "Child",
+    "cues": [
+      "Sink down into the hips",
+      "Extend out through the fingers"
+    ],
+    "narrator": {
+      "intro": "Child, also called Balasana, is a restorative pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Child. Soften your face and find a steady breath.",
+        "enter": "Move into Child with control. Sink down into the hips.",
+        "hold": "Hold Child. Sink down into the hips Extend out through the fingers",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Child slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "cobra": {
+    "name": "Cobra",
+    "cues": [
+      "Press down into the palms of the hands and work to straighten the arms"
+    ],
+    "narrator": {
+      "intro": "Cobra, also called Bhujangasana, is a backbend pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Cobra. Soften your face and find a steady breath.",
+        "enter": "Move into Cobra with control. Press down into the palms of the hands and work to straighten the arms.",
+        "hold": "Hold Cobra. Press down into the palms of the hands and work to straighten the arms",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Cobra slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "cow": {
+    "name": "Cow",
+    "cues": [
+      "Pull the belly down towards the mat",
+      "Keep the chest open"
+    ],
+    "narrator": {
+      "intro": "Cow, also called Bitilasana, is a seated pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Cow. Soften your face and find a steady breath.",
+        "enter": "Move into Cow with control. Pull the belly down towards the mat.",
+        "hold": "Hold Cow. Pull the belly down towards the mat Keep the chest open",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Cow slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "cow-face": {
+    "name": "Cow Face",
+    "cues": [
+      "Stack the knees directly over each other",
+      "Draw the knees down towards the mat"
+    ],
+    "narrator": {
+      "intro": "Cow Face, also called Gomukhasana, is a seated pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Cow Face. Soften your face and find a steady breath.",
+        "enter": "Move into Cow Face with control. Stack the knees directly over each other.",
+        "hold": "Hold Cow Face. Stack the knees directly over each other Draw the knees down towards the mat",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Cow Face slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "crescent-lunge": {
+    "name": "Crescent Lunge",
+    "cues": [
+      "Align your knee with your ankle",
+      "Lift the torso and pull the belly button in the spine"
+    ],
+    "narrator": {
+      "intro": "Crescent Lunge, also called Anjaneyasana, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Crescent Lunge. Soften your face and find a steady breath.",
+        "enter": "Move into Crescent Lunge with control. Align your knee with your ankle.",
+        "hold": "Hold Crescent Lunge. Align your knee with your ankle Lift the torso and pull the belly button in the spine",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Crescent Lunge slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "dancer": {
+    "name": "Dancer",
+    "cues": [
+      "Keep your gaze fixed in front of you",
+      "Ground down through all corners of your standing foot"
+    ],
+    "narrator": {
+      "intro": "Dancer, also called Natarajasana, is a balancing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Dancer. Soften your face and find a steady breath.",
+        "enter": "Move into Dancer with control. Keep your gaze fixed in front of you.",
+        "hold": "Hold Dancer. Keep your gaze fixed in front of you Ground down through all corners of your standing foot",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Dancer slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Move slowly and skip this pose if you feel sharp pain, dizziness, or joint strain. Ask a teacher if you are unsure."
+    }
+  },
+  "dolphin": {
+    "name": "Dolphin",
+    "cues": [
+      "Lift up through your tailbone",
+      "Lengthen through your torso"
+    ],
+    "narrator": {
+      "intro": "Dolphin, also called Ardha Pincha Mayurasana, is a inversion pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Dolphin. Soften your face and find a steady breath.",
+        "enter": "Move into Dolphin with control. Lift up through your tailbone.",
+        "hold": "Hold Dolphin. Lift up through your tailbone Lengthen through your torso",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Dolphin slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "eagle": {
+    "name": "Eagle",
+    "cues": [
+      "Sit back on your hips",
+      "Engage the core",
+      "Sink deeper into the hips to deepen the pose"
+    ],
+    "narrator": {
+      "intro": "Eagle, also called Garudasana, is a balancing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Eagle. Soften your face and find a steady breath.",
+        "enter": "Move into Eagle with control. Sit back on your hips.",
+        "hold": "Hold Eagle. Sit back on your hips Engage the core Sink deeper into the hips to deepen the pose",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Eagle slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "downward-facing-dog": {
+    "name": "Downward Facing Dog",
+    "cues": [
+      "Ground down through the hands and reach your heels towards the ground"
+    ],
+    "narrator": {
+      "intro": "Downward Facing Dog, also called Adho Mukha Svanasana, is a inversion pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Downward Facing Dog. Soften your face and find a steady breath.",
+        "enter": "Move into Downward Facing Dog with control. Ground down through the hands and reach your heels towards the ground.",
+        "hold": "Hold Downward Facing Dog. Ground down through the hands and reach your heels towards the ground",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Downward Facing Dog slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "easy": {
+    "name": "Easy",
+    "cues": [
+      "Press evenly down into the earth",
+      "Relax your shoulders",
+      "Lengthen up through your spine"
+    ],
+    "narrator": {
+      "intro": "Easy, also called Sukhasana, is a seated pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Easy. Soften your face and find a steady breath.",
+        "enter": "Move into Easy with control. Press evenly down into the earth.",
+        "hold": "Hold Easy. Press evenly down into the earth Relax your shoulders Lengthen up through your spine",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Easy slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "extended-side-angle": {
+    "name": "Extended Side Angle",
+    "cues": [
+      "Root down into the outer edge of your back foot",
+      "Rotate your chest upward"
+    ],
+    "narrator": {
+      "intro": "Extended Side Angle, also called Utthita Parsvakonasana, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Extended Side Angle. Soften your face and find a steady breath.",
+        "enter": "Move into Extended Side Angle with control. Root down into the outer edge of your back foot.",
+        "hold": "Hold Extended Side Angle. Root down into the outer edge of your back foot Rotate your chest upward",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Extended Side Angle slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "goddess": {
+    "name": "Goddess",
+    "cues": [
+      "Engage your core",
+      "Work to bring your thighs parallel to the mat",
+      "Sink deeper into your hips"
+    ],
+    "narrator": {
+      "intro": "Goddess, also called Utkata Konasana, is a standing pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Goddess. Soften your face and find a steady breath.",
+        "enter": "Move into Goddess with control. Engage your core.",
+        "hold": "Hold Goddess. Engage your core Work to bring your thighs parallel to the mat Sink deeper into your hips",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Goddess slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "half-moon": {
+    "name": "Half Moon",
+    "cues": [
+      "Press down through your standing foot",
+      "Keep your shoulders stacked",
+      "Keep your hips stacked over each other"
+    ],
+    "narrator": {
+      "intro": "Half Moon, also called Ardha Chandrasana, is a balancing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Half Moon. Soften your face and find a steady breath.",
+        "enter": "Move into Half Moon with control. Press down through your standing foot.",
+        "hold": "Hold Half Moon. Press down through your standing foot Keep your shoulders stacked Keep your hips stacked over each other",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Half Moon slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "halfway-lift": {
+    "name": "Halfway Lift",
+    "cues": [
+      "Keep your back flat as you lengthen forward",
+      "Draw your shoulders down away from your ears"
+    ],
+    "narrator": {
+      "intro": "Halfway Lift, also called Ardha Uttanasana, is a standing pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Halfway Lift. Soften your face and find a steady breath.",
+        "enter": "Move into Halfway Lift with control. Keep your back flat as you lengthen forward.",
+        "hold": "Hold Halfway Lift. Keep your back flat as you lengthen forward Draw your shoulders down away from your ears",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Halfway Lift slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "high-lunge": {
+    "name": "High Lunge",
+    "cues": [
+      "Align your front knee with your front ankle",
+      "Engage your glutes and quadriceps to keep your legs strong"
+    ],
+    "narrator": {
+      "intro": "High Lunge, also called Ashta Chandrasana, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for High Lunge. Soften your face and find a steady breath.",
+        "enter": "Move into High Lunge with control. Align your front knee with your front ankle.",
+        "hold": "Hold High Lunge. Align your front knee with your front ankle Engage your glutes and quadriceps to keep your legs strong",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release High Lunge slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "happy-baby": {
+    "name": "Happy Baby",
+    "cues": [
+      "Grab for your feet or ankles",
+      "Tuck your tailbone down towards the mat"
+    ],
+    "narrator": {
+      "intro": "Happy Baby, also called Ananda Balasana, is a restorative pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Happy Baby. Soften your face and find a steady breath.",
+        "enter": "Move into Happy Baby with control. Grab for your feet or ankles.",
+        "hold": "Hold Happy Baby. Grab for your feet or ankles Tuck your tailbone down towards the mat",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Happy Baby slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "lizard": {
+    "name": "Lizard",
+    "cues": [
+      "Keep your shoulders broad",
+      "Allow your spine to remain lengthened"
+    ],
+    "narrator": {
+      "intro": "Lizard, also called Utthan Pristhasana, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Lizard. Soften your face and find a steady breath.",
+        "enter": "Move into Lizard with control. Keep your shoulders broad.",
+        "hold": "Hold Lizard. Keep your shoulders broad Allow your spine to remain lengthened",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Lizard slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "locust": {
+    "name": "Locust",
+    "cues": [
+      "Broaden across your collar bones and chest",
+      "Lift your chest upwards"
+    ],
+    "narrator": {
+      "intro": "Locust, also called Salabhasana, is a backbend pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Locust. Soften your face and find a steady breath.",
+        "enter": "Move into Locust with control. Broaden across your collar bones and chest.",
+        "hold": "Hold Locust. Broaden across your collar bones and chest Lift your chest upwards",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Locust slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "mountain": {
+    "name": "Mountain",
+    "cues": [
+      "Engage your core",
+      "Allow your chest to be open",
+      "Lift slightly up through your kneecaps"
+    ],
+    "narrator": {
+      "intro": "Mountain, also called Tadasana, is a standing pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Mountain. Soften your face and find a steady breath.",
+        "enter": "Move into Mountain with control. Engage your core.",
+        "hold": "Hold Mountain. Engage your core Allow your chest to be open Lift slightly up through your kneecaps",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Mountain slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "savasana": {
+    "name": "Corpse",
+    "cues": [
+      "Close your eyes",
+      "Unclench your jaw",
+      "Allow your arms to rest comfortably away from your body"
+    ],
+    "narrator": {
+      "intro": "Corpse, also called Savasana, is a restorative pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Corpse. Soften your face and find a steady breath.",
+        "enter": "Move into Corpse with control. Close your eyes.",
+        "hold": "Hold Corpse. Close your eyes Unclench your jaw Allow your arms to rest comfortably away from your body",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Corpse slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "seated-forward-fold": {
+    "name": "Seated Forward Fold",
+    "cues": [
+      "Engage your core muscles",
+      "Draw your shoulders away from your ears"
+    ],
+    "narrator": {
+      "intro": "Seated Forward Fold, also called Paschimottanasana, is a seated pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Seated Forward Fold. Soften your face and find a steady breath.",
+        "enter": "Move into Seated Forward Fold with control. Engage your core muscles.",
+        "hold": "Hold Seated Forward Fold. Engage your core muscles Draw your shoulders away from your ears",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Seated Forward Fold slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "seated-spinal-twist": {
+    "name": "Seated Spinal Twist",
+    "cues": [
+      "Lengthen up through your spine",
+      "Engage your core muscles"
+    ],
+    "narrator": {
+      "intro": "Seated Spinal Twist, also called Ardha Matsyendrasana, is a seated pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Seated Spinal Twist. Soften your face and find a steady breath.",
+        "enter": "Move into Seated Spinal Twist with control. Lengthen up through your spine.",
+        "hold": "Hold Seated Spinal Twist. Lengthen up through your spine Engage your core muscles",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Seated Spinal Twist slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "side-plank": {
+    "name": "Side Plank",
+    "cues": [
+      "Stack your feet",
+      "Engage your quad muscles",
+      "Stack your shoulders"
+    ],
+    "narrator": {
+      "intro": "Side Plank, also called Vasisthasana, is a balancing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Side Plank. Soften your face and find a steady breath.",
+        "enter": "Move into Side Plank with control. Stack your feet.",
+        "hold": "Hold Side Plank. Stack your feet Engage your quad muscles Stack your shoulders",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Side Plank slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "standing-forward-fold": {
+    "name": "Standing Forward Fold",
+    "cues": [
+      "Allow your fold to come from your hips, not the waist",
+      "Keep your torso and spine long as you fold down"
+    ],
+    "narrator": {
+      "intro": "Standing Forward Fold, also called Uttanasana, is a standing pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Standing Forward Fold. Soften your face and find a steady breath.",
+        "enter": "Move into Standing Forward Fold with control. Allow your fold to come from your hips, not the waist.",
+        "hold": "Hold Standing Forward Fold. Allow your fold to come from your hips, not the waist Keep your torso and spine long as you fold down",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Standing Forward Fold slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "seated-straddle": {
+    "name": "Seated Straddle",
+    "cues": [
+      "Keep your spine long to avoid hunching over",
+      "Draw your shoulders down away from your ears"
+    ],
+    "narrator": {
+      "intro": "Seated Straddle, also called Upavistha Konasana, is a seated pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Seated Straddle. Soften your face and find a steady breath.",
+        "enter": "Move into Seated Straddle with control. Keep your spine long to avoid hunching over.",
+        "hold": "Hold Seated Straddle. Keep your spine long to avoid hunching over Draw your shoulders down away from your ears",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Seated Straddle slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "supine-twist": {
+    "name": "Supine Twist",
+    "cues": [
+      "Keep your spine long",
+      "Allow your shoulders to stay pressed to the ground"
+    ],
+    "narrator": {
+      "intro": "Supine Twist, also called Jathara Parivartanasana, is a restorative pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Supine Twist. Soften your face and find a steady breath.",
+        "enter": "Move into Supine Twist with control. Keep your spine long.",
+        "hold": "Hold Supine Twist. Keep your spine long Allow your shoulders to stay pressed to the ground",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Supine Twist slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "three-legged-dog": {
+    "name": "Three-Legged Dog",
+    "cues": [
+      "Lengthen up through your back leg",
+      "Engage your core"
+    ],
+    "narrator": {
+      "intro": "Three-Legged Dog, also called Eka Pada Adho Mukha Svanasana, is a inversion pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Three-Legged Dog. Soften your face and find a steady breath.",
+        "enter": "Move into Three-Legged Dog with control. Lengthen up through your back leg.",
+        "hold": "Hold Three-Legged Dog. Lengthen up through your back leg Engage your core",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Three-Legged Dog slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "tree": {
+    "name": "Tree",
+    "cues": [
+      "Draw your shoulders down your back",
+      "Ground down in your standing leg",
+      "Keep your gaze on a focus point"
+    ],
+    "narrator": {
+      "intro": "Tree, also called Vrksasana, is a balancing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Tree. Soften your face and find a steady breath.",
+        "enter": "Move into Tree with control. Draw your shoulders down your back.",
+        "hold": "Hold Tree. Draw your shoulders down your back Ground down in your standing leg Keep your gaze on a focus point",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Tree slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "triangle": {
+    "name": "Triangle",
+    "cues": [
+      "Lift up through the arches of the feet",
+      "Keep the arms in line with the shoulders"
+    ],
+    "narrator": {
+      "intro": "Triangle, also called Trikonasana, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Triangle. Soften your face and find a steady breath.",
+        "enter": "Move into Triangle with control. Lift up through the arches of the feet.",
+        "hold": "Hold Triangle. Lift up through the arches of the feet Keep the arms in line with the shoulders",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Triangle slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "plow": {
+    "name": "Plow",
+    "cues": [
+      "Press your toes into the mat",
+      "Engage your core muscles"
+    ],
+    "narrator": {
+      "intro": "Plow, also called Halasana, is a inversion pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Plow. Soften your face and find a steady breath.",
+        "enter": "Move into Plow with control. Press your toes into the mat.",
+        "hold": "Hold Plow. Press your toes into the mat Engage your core muscles",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Plow slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Move slowly and skip this pose if you feel sharp pain, dizziness, or joint strain. Ask a teacher if you are unsure."
+    }
+  },
+  "pigeon": {
+    "name": "Pigeon",
+    "cues": [
+      "Square hips to the front of the mat",
+      "Press gently into the top of the back foot"
+    ],
+    "narrator": {
+      "intro": "Pigeon, also called Rajakapotasana, is a restorative pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Pigeon. Soften your face and find a steady breath.",
+        "enter": "Move into Pigeon with control. Square hips to the front of the mat.",
+        "hold": "Hold Pigeon. Square hips to the front of the mat Press gently into the top of the back foot",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Pigeon slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "pyramid": {
+    "name": "Pyramid",
+    "cues": [
+      "Keep your torso elongated",
+      "Press firmly into the outer edges of both feet"
+    ],
+    "narrator": {
+      "intro": "Pyramid, also called Parsvottanasana, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Pyramid. Soften your face and find a steady breath.",
+        "enter": "Move into Pyramid with control. Keep your torso elongated.",
+        "hold": "Hold Pyramid. Keep your torso elongated Press firmly into the outer edges of both feet",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Pyramid slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "upward-facing-dog": {
+    "name": "Upward Facing Dog",
+    "cues": [
+      "Keep your shoulders down your back",
+      "Engage your abs",
+      "Keep your chest lifted and open"
+    ],
+    "narrator": {
+      "intro": "Upward Facing Dog, also called Urdhva Mukha Svanasana, is a backbend pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Upward Facing Dog. Soften your face and find a steady breath.",
+        "enter": "Move into Upward Facing Dog with control. Keep your shoulders down your back.",
+        "hold": "Hold Upward Facing Dog. Keep your shoulders down your back Engage your abs Keep your chest lifted and open",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Upward Facing Dog slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "warrior-1": {
+    "name": "Warrior I",
+    "cues": [
+      "Keep your hips squared to the front of the mat",
+      "Point your tailbone down towards the mat"
+    ],
+    "narrator": {
+      "intro": "Warrior I, also called Virabhadrasana I, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Warrior I. Soften your face and find a steady breath.",
+        "enter": "Move into Warrior I with control. Keep your hips squared to the front of the mat.",
+        "hold": "Hold Warrior I. Keep your hips squared to the front of the mat Point your tailbone down towards the mat",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Warrior I slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "warrior-2": {
+    "name": "Warrior II",
+    "cues": [
+      "Align your front knee over your front ankle",
+      "Work to get your front thigh parallel to the mat"
+    ],
+    "narrator": {
+      "intro": "Warrior II, also called Virabhadrasana II, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Warrior II. Soften your face and find a steady breath.",
+        "enter": "Move into Warrior II with control. Align your front knee over your front ankle.",
+        "hold": "Hold Warrior II. Align your front knee over your front ankle Work to get your front thigh parallel to the mat",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Warrior II slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "warrior-3": {
+    "name": "Warrior III",
+    "cues": [
+      "Press firmly into your standing foot",
+      "Engage your core muscles",
+      "Frame your arms by your ears"
+    ],
+    "narrator": {
+      "intro": "Warrior III, also called Virabhadrasana III, is a balancing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Warrior III. Soften your face and find a steady breath.",
+        "enter": "Move into Warrior III with control. Press firmly into your standing foot.",
+        "hold": "Hold Warrior III. Press firmly into your standing foot Engage your core muscles Frame your arms by your ears",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Warrior III slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "wheel": {
+    "name": "Wheel",
+    "cues": [
+      "Press down evenly through your arms and legs",
+      "Lift your hips up towards the sky"
+    ],
+    "narrator": {
+      "intro": "Wheel, also called Urdhva Dhanurasana, is a backbend pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Wheel. Soften your face and find a steady breath.",
+        "enter": "Move into Wheel with control. Press down evenly through your arms and legs.",
+        "hold": "Hold Wheel. Press down evenly through your arms and legs Lift your hips up towards the sky",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Wheel slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Move slowly and skip this pose if you feel sharp pain, dizziness, or joint strain. Ask a teacher if you are unsure."
+    }
+  },
+  "wide-legged-forward-fold": {
+    "name": "Wide-Legged Forward Fold",
+    "cues": [
+      "Fold from your hips",
+      "Engage your core muscles to keep you balanced"
+    ],
+    "narrator": {
+      "intro": "Wide-Legged Forward Fold, also called Prasarita Padottanasana, is a standing pose.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Wide-Legged Forward Fold. Soften your face and find a steady breath.",
+        "enter": "Move into Wide-Legged Forward Fold with control. Fold from your hips.",
+        "hold": "Hold Wide-Legged Forward Fold. Fold from your hips Engage your core muscles to keep you balanced",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Wide-Legged Forward Fold slowly and return to a neutral position."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  },
+  "reverse-warrior": {
+    "name": "Reverse Warrior",
+    "cues": [
+      "Reach your top arm back and open through the chest",
+      "Keep the front knee bent and stacked over the ankle",
+      "Press firmly into the outer edge of the back foot"
+    ],
+    "narrator": {
+      "intro": "Reverse Warrior, also called Viparita Virabhadrasana, is a standing pose. Practice both sides.",
+      "steps": {
+        "setup": "Come to a comfortable starting position for Reverse Warrior. Soften your face and find a steady breath.",
+        "enter": "Move into Reverse Warrior with control. Reach your top arm back and open through the chest.",
+        "hold": "Hold Reverse Warrior. Reach your top arm back and open through the chest Keep the front knee bent and stacked over the ankle Press firmly into the outer edge of the back foot",
+        "breathe": "Stay in the pose and breathe evenly. Let each inhale create length and each exhale create ease.",
+        "exit": "Release Reverse Warrior slowly and return to a neutral position. Then repeat on the other side."
+      },
+      "breath": "Inhale to lengthen the spine. Exhale to settle more deeply without forcing.",
+      "cautions": "Keep the breath smooth. Ease out of the pose if you feel pinching, numbness, or sharp discomfort."
+    }
+  }
+}

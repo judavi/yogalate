@@ -3,205 +3,176 @@
     <ion-header class="ion-no-border">
       <ion-toolbar>
         <ion-buttons slot="start">
-          <ion-button class="back-button" @click="goBack">
-            <ion-icon :icon="chevronBack" />
-            <span>Back</span>
-          </ion-button>
+          <ion-back-button default-href="/poses" :text="t('common.back')" />
         </ion-buttons>
+        <ion-title>{{ pose ? displayName : t('detail.notFound') }}</ion-title>
       </ion-toolbar>
     </ion-header>
 
     <ion-content class="ion-padding">
-      <div class="content-container" v-if="pose">
+      <div class="content-container" v-if="pose && content">
         <div class="pose-card">
-          <!-- Image Container with Gradient Overlay -->
           <div class="image-container">
-            <img :src="pose.image" :alt="pose.sanskrit_name" class="pose-illustration"/>
-            <div class="gradient-overlay"></div>
+            <img :src="image" :alt="content.name" class="pose-illustration" />
           </div>
 
-          <!-- Pose Names -->
           <div class="pose-names">
             <h2 class="sanskrit-name">{{ pose.sanskrit_name }}</h2>
-            <h3 class="english-name">{{ pose.english_name }}</h3>
+            <h3 class="english-name">{{ content.name }}</h3>
+            <p class="meta">
+              {{ t(`categories.${pose.category}`) }} · {{ t(`difficulty.${pose.difficulty}`) }}
+            </p>
+            <p class="meta">{{ t('detail.hold', { seconds: pose.defaultHoldSeconds }) }}</p>
+            <p v-if="pose.sides" class="meta">{{ t('detail.sides') }}</p>
           </div>
 
-          <!-- Cues Section -->
           <div class="cues-section">
             <h4 class="cues-title">
               <ion-icon :icon="bulbOutline"></ion-icon>
-              Practice Tips
+              {{ t('detail.tips') }}
             </h4>
             <ul class="cues-list">
-              <li v-for="(cue, index) in pose.cues" :key="index">
+              <li v-for="(cue, index) in content.cues" :key="index">
                 <ion-icon :icon="checkmarkCircleOutline"></ion-icon>
                 {{ cue }}
               </li>
             </ul>
           </div>
 
-          <!-- Practice Button -->
-          <ion-button 
-            expand="block" 
-            class="practice-button"
-            disabled
-          >
-            <ion-icon :icon="playOutline" slot="start"></ion-icon>
-            Practice Now - 🕒 Coming Soon
+          <ion-button expand="block" class="practice-button" @click="goToPractice">
+            <ion-icon :icon="headsetOutline" slot="start"></ion-icon>
+            {{ t('detail.listenPractice') }}
           </ion-button>
+
+          <div class="related" v-if="related.length">
+            <h4>{{ t('detail.related') }}</h4>
+            <ion-chip
+              v-for="item in related"
+              :key="item.id"
+              @click="openRelated(item.id)"
+            >
+              {{ poseName(item.id) }}
+            </ion-chip>
+          </div>
         </div>
+      </div>
+      <div v-else class="missing">
+        <p>{{ t('detail.notFound') }}</p>
+        <ion-button @click="router.push('/poses')">{{ t('detail.backToLibrary') }}</ion-button>
       </div>
     </ion-content>
   </ion-page>
 </template>
 
 <script setup lang="ts">
-import { 
-  IonPage, 
-  IonContent, 
+import {
+  IonPage,
+  IonContent,
   IonHeader,
   IonToolbar,
+  IonTitle,
   IonButton,
   IonButtons,
-  IonIcon
+  IonBackButton,
+  IonIcon,
+  IonChip,
 } from '@ionic/vue';
-import { 
-  chevronBack,
-  bulbOutline,
-  checkmarkCircleOutline,
-  playOutline
-} from 'ionicons/icons';
-import { ref, onMounted } from 'vue';
+import { bulbOutline, checkmarkCircleOutline, headsetOutline } from 'ionicons/icons';
+import { computed } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
-import yogaData from '../data/yogaData.json';
-
-interface Pose {
-  sanskrit_name: string;
-  english_name: string;
-  image_name: string;
-  image: string;
-  cues: string[];
-}
+import { useI18n } from 'vue-i18n';
+import { getPoseById, getPoseImage, getRelatedPoses } from '@/data/poses';
+import { poseContent, poseName } from '@/i18n';
 
 const router = useRouter();
 const route = useRoute();
+const { t, locale } = useI18n();
 
-const pose = ref<Pose | null>(null);
-
-onMounted(() => {
-  const poseId = Number(route.params.id);
-  if (isNaN(poseId) || poseId < 1 || poseId > yogaData.length) {
-    router.replace('/poses');
-    return;
-  }
-
-  const yogaPose = yogaData[poseId - 1];
-  if (yogaPose) {
-    pose.value = {
-      ...yogaPose,
-      image: `/posesBasic/${yogaPose.image_name}`
-    };
-  }
+const pose = computed(() => getPoseById(String(route.params.id ?? '')));
+const content = computed(() => {
+  locale.value;
+  return pose.value ? poseContent(pose.value.id) : undefined;
 });
+const image = computed(() => (pose.value ? getPoseImage(pose.value) : ''));
+const related = computed(() => (pose.value ? getRelatedPoses(pose.value) : []));
+const displayName = computed(() => content.value?.name ?? pose.value?.sanskrit_name ?? '');
 
-const goBack = async () => {
-  await router.replace('/poses');
+const goToPractice = async () => {
+  if (!pose.value) return;
+  await router.push(`/poses/${pose.value.id}/practice`);
 };
 
-const goToStudy = async () => {
-  await router.replace('/study');
+const openRelated = async (id: string) => {
+  await router.push(`/poses/${id}`);
 };
 </script>
 
 <style scoped>
-:deep(ion-content) {
-  --background: #FFFFFF;
-}
-
-ion-content {
-  --background: #FFFFFF;
-}
-
 .content-container {
   display: flex;
   justify-content: center;
-  align-items: flex-start;
-  min-height: 100%;
-  padding: 20px;
-  background: #FFFFFF;
+  padding-bottom: 24px;
 }
 
 .pose-card {
-  background: #FFFFFF;
+  background: var(--ion-card-background);
   border-radius: 24px;
   width: 100%;
-  max-width: 400px;
+  max-width: 520px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
   overflow: hidden;
 }
 
 .image-container {
-  position: relative;
   width: 100%;
-  aspect-ratio: 1;
-  background: #FFFFFF;
-  overflow: hidden;
+  height: 220px;
+  background: var(--yogalate-surface);
 }
 
 .pose-illustration {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  padding: 32px;
-}
-
-.gradient-overlay {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 100px;
-  background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.9));
+  padding: 24px;
 }
 
 .pose-names {
-  padding: 24px;
+  padding: 24px 24px 8px;
   text-align: center;
 }
 
 .sanskrit-name {
-  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 28px;
-  color: #2B8A8A;
+  color: var(--ion-color-primary);
   margin: 0;
 }
 
 .english-name {
-  font-family: 'Poppins', sans-serif;
   font-weight: 500;
   font-size: 18px;
-  color: #666;
+  color: var(--yogalate-muted);
   margin: 8px 0 0 0;
 }
 
+.meta {
+  margin: 8px 0 0;
+  color: var(--yogalate-muted);
+  font-size: 14px;
+}
+
 .cues-section {
-  padding: 0 24px 24px;
+  padding: 16px 24px 8px;
 }
 
 .cues-title {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-family: 'Poppins', sans-serif;
   font-weight: 600;
   font-size: 18px;
-  color: #2B8A8A;
+  color: var(--ion-color-primary);
   margin: 0 0 16px 0;
-}
-
-.cues-title ion-icon {
-  font-size: 20px;
 }
 
 .cues-list {
@@ -215,57 +186,39 @@ ion-content {
   align-items: flex-start;
   gap: 12px;
   padding: 12px 16px;
-  background: #F0F9F9;
+  background: var(--yogalate-tip-bg);
   border-radius: 12px;
   margin-bottom: 8px;
-  font-family: 'Poppins', sans-serif;
-  font-size: 15px;
-  color: #2D3436;
+  color: var(--ion-text-color);
   line-height: 1.4;
 }
 
 .cues-list li ion-icon {
-  color: #2B8A8A;
+  color: var(--ion-color-primary);
   font-size: 20px;
   flex-shrink: 0;
   margin-top: 2px;
 }
 
 .practice-button {
-  margin: 0 24px 24px;
+  margin: 16px 24px 8px;
   height: 56px;
-  --background: #2B8A8A;
+  --background: var(--ion-color-primary);
   --border-radius: 12px;
-  font-family: 'Poppins', sans-serif;
   font-weight: 600;
-  font-size: 16px;
 }
 
-.practice-button ion-icon {
-  font-size: 20px;
+.related {
+  padding: 8px 24px 24px;
 }
 
-.back-button {
-  --padding-start: 8px;
-  --padding-end: 16px;
-  --padding-top: 12px;
-  --padding-bottom: 12px;
-  height: 44px;
-  font-family: 'Poppins', sans-serif;
-  font-weight: 500;
-  font-size: 17px;
-  --color: #2B8A8A;
-  text-transform: none;
-  letter-spacing: -0.4px;
+.related h4 {
+  color: var(--ion-color-primary);
 }
 
-.back-button ion-icon {
-  font-size: 24px;
-  margin-right: 4px;
+.missing {
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--ion-text-color);
 }
-
-ion-toolbar {
-  --background: #FFFFFF;
-  --border-style: none;
-}
-</style> 
+</style>

@@ -1,0 +1,135 @@
+{
+  "app": {
+    "name": "Yogalate",
+    "tagline": "Learn yoga poses, practice with a narrator, and track your progress."
+  },
+  "tabs": {
+    "home": "Home",
+    "library": "Library",
+    "practice": "Practice",
+    "progress": "Progress"
+  },
+  "common": {
+    "back": "Back",
+    "settings": "Settings",
+    "close": "Close"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "es": "Spanish"
+  },
+  "home": {
+    "title": "Yogalate",
+    "description": "Flip through pose cards, listen to guided practice, and quiz yourself on Sanskrit names.",
+    "startQuiz": "Start quiz",
+    "openLibrary": "Pose library",
+    "openPractice": "Listen and practice",
+    "support": "Support creator"
+  },
+  "library": {
+    "title": "Pose library",
+    "search": "Search poses",
+    "allCategories": "All",
+    "sanskrit": "Sanskrit",
+    "english": "English",
+    "empty": "No poses match that search.",
+    "poseCount": "{count} poses",
+    "openPose": "Open {name}"
+  },
+  "categories": {
+    "standing": "Standing",
+    "seated": "Seated",
+    "backbend": "Backbend",
+    "balance": "Balance",
+    "inversion": "Inversion",
+    "restorative": "Restorative"
+  },
+  "difficulty": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "detail": {
+    "tips": "Practice tips",
+    "listenPractice": "Listen & Practice",
+    "related": "Related poses",
+    "hold": "Default hold: {seconds}s",
+    "sides": "Practice both sides",
+    "notFound": "That pose could not be found.",
+    "backToLibrary": "Back to library"
+  },
+  "practice": {
+    "title": "Practice",
+    "subtitle": "Choose a guided narration or test yourself with a quiz.",
+    "guided": "Guided practice",
+    "guidedHelp": "Pick a pose to hear setup, hold, and exit cues.",
+    "quiz": "Name quiz",
+    "quizHelp": "See a pose and choose the matching name.",
+    "startQuiz": "Start quiz",
+    "listen": "Listen"
+  },
+  "quiz": {
+    "title": "Pose quiz",
+    "chooseLength": "Session length",
+    "length5": "5 poses",
+    "length10": "10 poses",
+    "length20": "20 poses",
+    "lengthAll": "All poses",
+    "start": "Begin",
+    "next": "Next",
+    "progress": "Question {current} of {total}",
+    "correct": "Correct",
+    "incorrect": "Incorrect"
+  },
+  "score": {
+    "title": "Great job!",
+    "subtitle": "You completed this practice session.",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "accuracy": "{percent}% accuracy",
+    "home": "Return home",
+    "retry": "Try again",
+    "missed": "Poses to review",
+    "review": "Review {name}",
+    "noMissed": "You named every pose correctly."
+  },
+  "progress": {
+    "title": "Progress",
+    "empty": "Finish a quiz to see your scores here.",
+    "sessions": "Sessions",
+    "bestAccuracy": "Best accuracy",
+    "lastScore": "Last score",
+    "recent": "Recent sessions",
+    "sessionLine": "{correct}/{total} · {accuracy}%"
+  },
+  "narrator": {
+    "title": "Listen & Practice",
+    "play": "Play",
+    "pause": "Pause",
+    "prev": "Previous step",
+    "next": "Next step",
+    "repeat": "Repeat step",
+    "speed": "Speed",
+    "hold": "Hold",
+    "left": "Left side",
+    "right": "Right side",
+    "voiceVolume": "Voice",
+    "musicVolume": "Music",
+    "musicTrack": "Background music",
+    "noMusic": "No music tracks bundled yet",
+    "usingSpeech": "Using on-device speech",
+    "usingClips": "Playing narrator audio",
+    "breath": "Breath",
+    "cautions": "Cautions",
+    "complete": "Practice complete",
+    "steps": {
+      "intro": "Intro",
+      "setup": "Setup",
+      "enter": "Enter",
+      "hold": "Hold",
+      "breathe": "Breathe",
+      "exit": "Exit"
+    }
+  }
+}

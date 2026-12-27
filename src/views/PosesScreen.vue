@@ -2,39 +2,69 @@
   <ion-page>
     <ion-header class="ion-no-border">
       <ion-toolbar>
-        <ion-buttons slot="start">
-          <ion-button class="back-button" @click="goBack">
-            <ion-icon :icon="chevronBack" />
-            <span>Back</span>
-          </ion-button>
-        </ion-buttons>
+        <ion-title>{{ t('library.title') }}</ion-title>
+      </ion-toolbar>
+      <ion-toolbar>
+        <ion-searchbar
+          :placeholder="t('library.search')"
+          :value="query"
+          debounce="150"
+          @ionInput="onSearch"
+        />
       </ion-toolbar>
     </ion-header>
 
     <ion-content :fullscreen="true" class="ion-padding">
-      <!-- Hero Image Section -->
-      <div class="hero-section" role="banner">
-        <img :src="heroImage" alt="Yoga Hero" class="hero-image"/>
-        <h1 class="main-title">Yoga Poses</h1>
+      <div class="hero-section">
+        <img src="/hero.png" :alt="t('library.title')" class="hero-image" />
       </div>
 
-      <!-- Stats Section -->
+      <div class="toolbar-row">
+        <p class="pose-count">{{ t('library.poseCount', { count: filteredPoses.length }) }}</p>
+        <ion-segment :value="nameMode" @ionChange="onNameMode">
+          <ion-segment-button value="sanskrit">
+            <ion-label>{{ t('library.sanskrit') }}</ion-label>
+          </ion-segment-button>
+          <ion-segment-button value="localized">
+            <ion-label>{{ t('library.english') }}</ion-label>
+          </ion-segment-button>
+        </ion-segment>
+      </div>
 
+      <div class="chip-row" role="list">
+        <ion-chip
+          :outline="category !== 'all'"
+          :color="category === 'all' ? 'primary' : undefined"
+          @click="category = 'all'"
+        >
+          {{ t('library.allCategories') }}
+        </ion-chip>
+        <ion-chip
+          v-for="item in categories"
+          :key="item"
+          :outline="category !== item"
+          :color="category === item ? 'primary' : undefined"
+          @click="category = item"
+        >
+          {{ t(`categories.${item}`) }}
+        </ion-chip>
+      </div>
 
-      <!-- Grid of Poses -->
+      <p v-if="!filteredPoses.length" class="empty">{{ t('library.empty') }}</p>
+
       <ion-grid>
         <ion-row>
-          <ion-col 
-            size="4" 
-            v-for="pose in poses" 
+          <ion-col
+            v-for="pose in filteredPoses"
             :key="pose.id"
-            tabindex="0"
+            size="6"
+            size-md="4"
+            size-lg="3"
           >
             <pose-card
               :pose-id="pose.id"
-              :pose-name="pose.name"
-              :image-path="pose.image"
-              role="article"
+              :pose-name="displayName(pose)"
+              :image-path="getPoseImage(pose)"
             />
           </ion-col>
         </ion-row>
@@ -44,131 +74,100 @@
 </template>
 
 <script setup lang="ts">
-import { 
-  IonPage, 
-  IonHeader, 
-  IonToolbar, 
+import {
+  IonPage,
+  IonHeader,
+  IonToolbar,
+  IonTitle,
   IonContent,
   IonGrid,
   IonRow,
   IonCol,
-  IonButton,
-  IonButtons,
-  IonIcon
+  IonSearchbar,
+  IonChip,
+  IonSegment,
+  IonSegmentButton,
+  IonLabel,
 } from '@ionic/vue';
-import { chevronBack } from 'ionicons/icons';
+import { computed, onMounted, ref } from 'vue';
+import { useI18n } from 'vue-i18n';
 import PoseCard from '@/components/PoseCard.vue';
-import { ref } from 'vue';
-import yogaData from '../data/yogaData.json';
-import { useRouter } from 'vue-router';
+import { getPoseImage, searchPoses } from '@/data/poses';
+import { POSE_CATEGORIES, type Pose, type PoseCategory } from '@/types/pose';
+import { loadNameMode, poseName, saveNameMode, type NameMode } from '@/i18n';
 
-const router = useRouter();
-const goBack = async () => {
-  await router.replace('/welcome');
+const { t, locale } = useI18n();
+const query = ref('');
+const category = ref<'all' | PoseCategory>('all');
+const nameMode = ref<NameMode>('sanskrit');
+const categories = POSE_CATEGORIES;
+
+const names = computed(() => {
+  locale.value;
+  return Object.fromEntries(
+    searchPoses('', 'all', {}).map((pose) => [pose.id, poseName(pose.id)]),
+  );
+});
+
+const filteredPoses = computed(() => searchPoses(query.value, category.value, names.value));
+
+const displayName = (pose: Pose) => (
+  nameMode.value === 'sanskrit' ? pose.sanskrit_name : poseName(pose.id)
+);
+
+const onSearch = (event: CustomEvent) => {
+  query.value = String(event.detail.value ?? '');
 };
 
-// Use direct path to public folder
-const heroImage = '/hero.png';
+const onNameMode = async (event: CustomEvent) => {
+  const value = event.detail.value === 'localized' ? 'localized' : 'sanskrit';
+  nameMode.value = value;
+  await saveNameMode(value);
+};
 
-// Transform yoga data to match our needs
-const poses = ref(yogaData.map((pose, index) => ({
-  id: index + 1,
-  name: pose.english_name,
-  image: `/posesBasic/${pose.image_name}`
-})));
+onMounted(async () => {
+  nameMode.value = await loadNameMode();
+});
 </script>
 
 <style scoped>
 .hero-section {
   position: relative;
-  margin: -16px -16px 24px -16px;
+  margin: -16px -16px 20px -16px;
 }
 
 .hero-image {
   width: 100%;
-  height: 300px;
+  height: 96px;
   object-fit: cover;
 }
 
-.main-title {
-  position: absolute;
-  bottom: -20px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: white;
-  padding: 12px 32px;
-  border-radius: 20px;
-  font-size: 24px;
-  font-weight: 700;
-  color: #000;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  margin: 0;
-}
-
-.stats-container {
+.toolbar-row {
   display: flex;
-  justify-content: space-around;
-  padding: 20px;
-  background: #f8f9fa;
-  margin: 32px 16px 16px 16px;
-  border-radius: 16px;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px 0;
 }
 
-.stat-item {
-  text-align: center;
-}
-
-.stat-item h2 {
-  font-size: 24px;
-  font-weight: 700;
+.pose-count {
   margin: 0;
-  color: #007AFF;
-}
-
-.stat-item p {
+  color: var(--yogalate-muted);
   font-size: 14px;
-  color: #666;
-  margin: 4px 0 0 0;
 }
 
-ion-content {
-  --background: #ffffff;
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 12px;
 }
 
-.back-button {
-  --padding-start: 8px;
-  --padding-end: 16px;
-  --padding-top: 12px;
-  --padding-bottom: 12px;
-  height: 44px; /* Apple's minimum touch target size */
-  font-family: 'Poppins', sans-serif;
-  font-weight: 500;
-  font-size: 17px; /* iOS standard size */
-  --color: #2B8A8A;
-  text-transform: none;
-  letter-spacing: -0.4px;
+.empty {
+  text-align: center;
+  color: var(--yogalate-muted);
 }
 
-.back-button ion-icon {
-  font-size: 24px;
-  margin-right: 4px;
-}
-
-ion-col {
-  outline: none;
-}
-
-ion-col:focus {
-  outline: none;
-}
-
-ion-col:focus-visible {
-  outline: 2px solid #2B8A8A;
-  border-radius: 8px;
-}
-
-ion-toolbar {
-  --background: #FFFFFF;
-  --border-style: none;
+ion-segment {
+  width: 100%;
 }
 </style>

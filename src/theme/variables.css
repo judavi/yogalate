@@ -2,20 +2,60 @@
 http://ionicframework.com/docs/theming/ */
 
 :root {
-  --ion-color-primary: #007AFF;
-  --ion-color-primary-rgb: 0, 122, 255;
+  --ion-color-primary: #2B8A8A;
+  --ion-color-primary-rgb: 43, 138, 138;
   --ion-color-primary-contrast: #ffffff;
   --ion-color-primary-contrast-rgb: 255, 255, 255;
-  --ion-color-primary-shade: #006be0;
-  --ion-color-primary-tint: #1a87ff;
+  --ion-color-primary-shade: #267979;
+  --ion-color-primary-tint: #409696;
 
-  /* Add more custom colors as needed */
+  --ion-color-success: #2f9e62;
+  --ion-color-success-rgb: 47, 158, 98;
+  --ion-color-danger: #d64545;
+  --ion-color-danger-rgb: 214, 69, 69;
 
   --ion-background-color: #ffffff;
   --ion-background-color-rgb: 255, 255, 255;
+  --ion-text-color: #1c1c1e;
+  --ion-text-color-rgb: 28, 28, 30;
+  --ion-card-background: #ffffff;
+  --ion-item-background: #ffffff;
+  --ion-toolbar-background: #ffffff;
+  --ion-tab-bar-background: #ffffff;
 
-  --ion-text-color: #000000;
-  --ion-text-color-rgb: 0, 0, 0;
+  --yogalate-surface: #f4f7f7;
+  --yogalate-muted: #5c6670;
+  --yogalate-tip-bg: #f0f9f9;
 
   --ion-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-background-color: #121212;
+    --ion-background-color-rgb: 18, 18, 18;
+    --ion-text-color: #f5f5f7;
+    --ion-text-color-rgb: 245, 245, 247;
+    --ion-card-background: #1c1c1e;
+    --ion-item-background: #1c1c1e;
+    --ion-toolbar-background: #1c1c1e;
+    --ion-tab-bar-background: #1c1c1e;
+    --yogalate-surface: #1c1c1e;
+    --yogalate-muted: #c7c7cc;
+    --yogalate-tip-bg: #1b3333;
+  }
+}
+
+ion-content {
+  --background: var(--ion-background-color);
+  --color: var(--ion-text-color);
+}
+
+ion-toolbar {
+  --background: var(--ion-toolbar-background);
+  --color: var(--ion-text-color);
+}
+
+ion-tab-bar {
+  --background: var(--ion-tab-bar-background);
 }
