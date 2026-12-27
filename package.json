@@ -1,17 +1,30 @@
 {
   "name": "yogalate",
   "private": true,
-  "version": "0.0.1",
+  "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20 <23",
+    "npm": ">=10"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc && vite build",
     "preview": "vite preview",
     "typecheck": "vue-tsc --noEmit",
     "test:e2e": "cypress run",
+    "test:e2e:ci": "bash scripts/run-e2e-ci.sh",
     "test:unit": "vitest run",
+    "test:unit:watch": "vitest",
     "check:i18n": "node scripts/check-i18n.mjs",
-    "lint": "eslint ."
+    "lint": "eslint . --ext .js,.cjs,.mjs,.ts,.vue",
+    "lint:fix": "eslint . --ext .js,.cjs,.mjs,.ts,.vue --fix",
+    "cap:sync": "npm run build && npx cap sync",
+    "ios:sync": "npm run build && npx cap sync ios",
+    "ios:prepare": "bash scripts/ios-prepare.sh",
+    "ios:build": "bash scripts/ios-simulator-build.sh",
+    "ios:open": "npx cap open ios",
+    "version:sync": "node scripts/sync-ios-version.mjs"
   },
   "dependencies": {
     "@capacitor/app": "7.0.0",

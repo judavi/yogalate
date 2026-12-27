@@ -19,6 +19,7 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'jsdom',
+    include: ['tests/unit/**/*.spec.ts'],
     alias: {
       '@': path.resolve(__dirname, './src'),
     },
