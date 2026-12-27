@@ -81,6 +81,7 @@ CI builds an unsigned Simulator app on every pull request. Signed TestFlight / A
 ## Project layout
 
 - `src/data/yogaData.json` — pose catalog and metadata
+- `public/poses/` — pose illustrations (`<pose-id>.webp`)
 - `src/locales/ui/` — interface strings
 - `src/locales/poses/` — pose names, cues, and narrator scripts
 - `public/audio/` — optional narrator clips and music manifests

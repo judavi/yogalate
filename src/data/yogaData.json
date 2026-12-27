@@ -2,7 +2,7 @@
   {
     "id": "balancing-table",
     "sanskrit_name": "Dandayamna Bharmanasana",
-    "image_name": "balancing_table.jpg",
+    "image_name": "balancing-table.webp",
     "category": "balance",
     "difficulty": "beginner",
     "sides": true,
@@ -16,7 +16,7 @@
   {
     "id": "boat",
     "sanskrit_name": "Navasana",
-    "image_name": "boat.jpg",
+    "image_name": "boat.webp",
     "category": "seated",
     "difficulty": "intermediate",
     "sides": false,
@@ -30,7 +30,7 @@
   {
     "id": "bound-angle",
     "sanskrit_name": "Baddha Konasana",
-    "image_name": "bound_angle.jpg",
+    "image_name": "bound-angle.webp",
     "category": "seated",
     "difficulty": "beginner",
     "sides": false,
@@ -44,7 +44,7 @@
   {
     "id": "bow",
     "sanskrit_name": "Dhanurasana",
-    "image_name": "bow.jpg",
+    "image_name": "bow.webp",
     "category": "backbend",
     "difficulty": "intermediate",
     "sides": false,
@@ -58,7 +58,7 @@
   {
     "id": "bridge",
     "sanskrit_name": "Setu Bandha Sarvangasana",
-    "image_name": "bridge.jpg",
+    "image_name": "bridge.webp",
     "category": "backbend",
     "difficulty": "beginner",
     "sides": false,
@@ -72,7 +72,7 @@
   {
     "id": "camel",
     "sanskrit_name": "Ustrasana",
-    "image_name": "camel.jpg",
+    "image_name": "camel.webp",
     "category": "backbend",
     "difficulty": "intermediate",
     "sides": false,
@@ -86,7 +86,7 @@
   {
     "id": "cat",
     "sanskrit_name": "Marjaryasana",
-    "image_name": "cat.jpg",
+    "image_name": "cat.webp",
     "category": "seated",
     "difficulty": "beginner",
     "sides": false,
@@ -99,7 +99,7 @@
   {
     "id": "chair",
     "sanskrit_name": "Utkatasana",
-    "image_name": "chair.jpg",
+    "image_name": "chair.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": false,
@@ -113,7 +113,7 @@
   {
     "id": "chaturanga",
     "sanskrit_name": "Chaturanga Dandasana",
-    "image_name": "chaturanga.jpg",
+    "image_name": "chaturanga.webp",
     "category": "standing",
     "difficulty": "intermediate",
     "sides": false,
@@ -127,7 +127,7 @@
   {
     "id": "child",
     "sanskrit_name": "Balasana",
-    "image_name": "child.jpg",
+    "image_name": "child.webp",
     "category": "restorative",
     "difficulty": "beginner",
     "sides": false,
@@ -141,7 +141,7 @@
   {
     "id": "cobra",
     "sanskrit_name": "Bhujangasana",
-    "image_name": "cobra.jpg",
+    "image_name": "cobra.webp",
     "category": "backbend",
     "difficulty": "beginner",
     "sides": false,
@@ -155,7 +155,7 @@
   {
     "id": "cow",
     "sanskrit_name": "Bitilasana",
-    "image_name": "cow.jpg",
+    "image_name": "cow.webp",
     "category": "seated",
     "difficulty": "beginner",
     "sides": false,
@@ -168,7 +168,7 @@
   {
     "id": "cow-face",
     "sanskrit_name": "Gomukhasana",
-    "image_name": "cow_face.jpg",
+    "image_name": "cow-face.webp",
     "category": "seated",
     "difficulty": "intermediate",
     "sides": true,
@@ -182,7 +182,7 @@
   {
     "id": "crescent-lunge",
     "sanskrit_name": "Anjaneyasana",
-    "image_name": "crescent_lunge.jpg",
+    "image_name": "crescent-lunge.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": true,
@@ -196,7 +196,7 @@
   {
     "id": "dancer",
     "sanskrit_name": "Natarajasana",
-    "image_name": "dancer.jpg",
+    "image_name": "dancer.webp",
     "category": "balance",
     "difficulty": "advanced",
     "sides": true,
@@ -210,7 +210,7 @@
   {
     "id": "dolphin",
     "sanskrit_name": "Ardha Pincha Mayurasana",
-    "image_name": "dolphin.jpg",
+    "image_name": "dolphin.webp",
     "category": "inversion",
     "difficulty": "intermediate",
     "sides": false,
@@ -224,7 +224,7 @@
   {
     "id": "downward-facing-dog",
     "sanskrit_name": "Adho Mukha Svanasana",
-    "image_name": "downward_facing_dog.jpg",
+    "image_name": "downward-facing-dog.webp",
     "category": "inversion",
     "difficulty": "beginner",
     "sides": false,
@@ -238,7 +238,7 @@
   {
     "id": "eagle",
     "sanskrit_name": "Garudasana",
-    "image_name": "eagle.jpg",
+    "image_name": "eagle.webp",
     "category": "balance",
     "difficulty": "intermediate",
     "sides": true,
@@ -252,7 +252,7 @@
   {
     "id": "easy",
     "sanskrit_name": "Sukhasana",
-    "image_name": "easy.jpg",
+    "image_name": "easy.webp",
     "category": "seated",
     "difficulty": "beginner",
     "sides": false,
@@ -266,7 +266,7 @@
   {
     "id": "extended-side-angle",
     "sanskrit_name": "Utthita Parsvakonasana",
-    "image_name": "extended_side_angle.jpg",
+    "image_name": "extended-side-angle.webp",
     "category": "standing",
     "difficulty": "intermediate",
     "sides": true,
@@ -280,7 +280,7 @@
   {
     "id": "goddess",
     "sanskrit_name": "Utkata Konasana",
-    "image_name": "goddess.jpg",
+    "image_name": "goddess.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": false,
@@ -294,7 +294,7 @@
   {
     "id": "half-moon",
     "sanskrit_name": "Ardha Chandrasana",
-    "image_name": "half_moon.jpg",
+    "image_name": "half-moon.webp",
     "category": "balance",
     "difficulty": "intermediate",
     "sides": true,
@@ -308,7 +308,7 @@
   {
     "id": "halfway-lift",
     "sanskrit_name": "Ardha Uttanasana",
-    "image_name": "halfway_lift.jpg",
+    "image_name": "halfway-lift.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": false,
@@ -322,7 +322,7 @@
   {
     "id": "happy-baby",
     "sanskrit_name": "Ananda Balasana",
-    "image_name": "happy_baby.jpg",
+    "image_name": "happy-baby.webp",
     "category": "restorative",
     "difficulty": "beginner",
     "sides": false,
@@ -336,7 +336,7 @@
   {
     "id": "high-lunge",
     "sanskrit_name": "Ashta Chandrasana",
-    "image_name": "high_lunge.jpg",
+    "image_name": "high-lunge.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": true,
@@ -350,7 +350,7 @@
   {
     "id": "lizard",
     "sanskrit_name": "Utthan Pristhasana",
-    "image_name": "lizard.jpg",
+    "image_name": "lizard.webp",
     "category": "standing",
     "difficulty": "intermediate",
     "sides": true,
@@ -364,7 +364,7 @@
   {
     "id": "locust",
     "sanskrit_name": "Salabhasana",
-    "image_name": "locust.jpg",
+    "image_name": "locust.webp",
     "category": "backbend",
     "difficulty": "beginner",
     "sides": false,
@@ -378,7 +378,7 @@
   {
     "id": "mountain",
     "sanskrit_name": "Tadasana",
-    "image_name": "mountain.jpg",
+    "image_name": "mountain.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": false,
@@ -392,7 +392,7 @@
   {
     "id": "pigeon",
     "sanskrit_name": "Rajakapotasana",
-    "image_name": "pigeon.jpg",
+    "image_name": "pigeon.webp",
     "category": "restorative",
     "difficulty": "intermediate",
     "sides": true,
@@ -406,7 +406,7 @@
   {
     "id": "plow",
     "sanskrit_name": "Halasana",
-    "image_name": "plow.jpg",
+    "image_name": "plow.webp",
     "category": "inversion",
     "difficulty": "advanced",
     "sides": false,
@@ -420,7 +420,7 @@
   {
     "id": "pyramid",
     "sanskrit_name": "Parsvottanasana",
-    "image_name": "pyramid.jpg",
+    "image_name": "pyramid.webp",
     "category": "standing",
     "difficulty": "intermediate",
     "sides": true,
@@ -434,7 +434,7 @@
   {
     "id": "reverse-warrior",
     "sanskrit_name": "Viparita Virabhadrasana",
-    "image_name": "reverse_warrior.jpg",
+    "image_name": "reverse-warrior.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": true,
@@ -448,7 +448,7 @@
   {
     "id": "savasana",
     "sanskrit_name": "Savasana",
-    "image_name": "savasana.jpg",
+    "image_name": "savasana.webp",
     "category": "restorative",
     "difficulty": "beginner",
     "sides": false,
@@ -462,7 +462,7 @@
   {
     "id": "seated-forward-fold",
     "sanskrit_name": "Paschimottanasana",
-    "image_name": "seated_forward_fold.jpg",
+    "image_name": "seated-forward-fold.webp",
     "category": "seated",
     "difficulty": "beginner",
     "sides": false,
@@ -476,7 +476,7 @@
   {
     "id": "seated-spinal-twist",
     "sanskrit_name": "Ardha Matsyendrasana",
-    "image_name": "seated_spinal_twist.jpg",
+    "image_name": "seated-spinal-twist.webp",
     "category": "seated",
     "difficulty": "beginner",
     "sides": true,
@@ -490,7 +490,7 @@
   {
     "id": "seated-straddle",
     "sanskrit_name": "Upavistha Konasana",
-    "image_name": "seated_straddle.jpg",
+    "image_name": "seated-straddle.webp",
     "category": "seated",
     "difficulty": "beginner",
     "sides": false,
@@ -504,7 +504,7 @@
   {
     "id": "side-plank",
     "sanskrit_name": "Vasisthasana",
-    "image_name": "side_plank.jpg",
+    "image_name": "side-plank.webp",
     "category": "balance",
     "difficulty": "intermediate",
     "sides": true,
@@ -518,7 +518,7 @@
   {
     "id": "standing-forward-fold",
     "sanskrit_name": "Uttanasana",
-    "image_name": "standing_forward_fold.jpg",
+    "image_name": "standing-forward-fold.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": false,
@@ -532,7 +532,7 @@
   {
     "id": "supine-twist",
     "sanskrit_name": "Jathara Parivartanasana",
-    "image_name": "supine_twist.jpg",
+    "image_name": "supine-twist.webp",
     "category": "restorative",
     "difficulty": "beginner",
     "sides": true,
@@ -546,7 +546,7 @@
   {
     "id": "three-legged-dog",
     "sanskrit_name": "Eka Pada Adho Mukha Svanasana",
-    "image_name": "three_legged_dog.jpg",
+    "image_name": "three-legged-dog.webp",
     "category": "inversion",
     "difficulty": "intermediate",
     "sides": true,
@@ -560,7 +560,7 @@
   {
     "id": "tree",
     "sanskrit_name": "Vrksasana",
-    "image_name": "tree.jpg",
+    "image_name": "tree.webp",
     "category": "balance",
     "difficulty": "beginner",
     "sides": true,
@@ -574,7 +574,7 @@
   {
     "id": "triangle",
     "sanskrit_name": "Trikonasana",
-    "image_name": "triangle.jpg",
+    "image_name": "triangle.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": true,
@@ -588,7 +588,7 @@
   {
     "id": "upward-facing-dog",
     "sanskrit_name": "Urdhva Mukha Svanasana",
-    "image_name": "upward_facing_dog.jpg",
+    "image_name": "upward-facing-dog.webp",
     "category": "backbend",
     "difficulty": "beginner",
     "sides": false,
@@ -602,7 +602,7 @@
   {
     "id": "warrior-1",
     "sanskrit_name": "Virabhadrasana I",
-    "image_name": "warrior_1.jpg",
+    "image_name": "warrior-1.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": true,
@@ -616,7 +616,7 @@
   {
     "id": "warrior-2",
     "sanskrit_name": "Virabhadrasana II",
-    "image_name": "warrior_2.jpg",
+    "image_name": "warrior-2.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": true,
@@ -630,7 +630,7 @@
   {
     "id": "warrior-3",
     "sanskrit_name": "Virabhadrasana III",
-    "image_name": "warrior_3.jpg",
+    "image_name": "warrior-3.webp",
     "category": "balance",
     "difficulty": "intermediate",
     "sides": true,
@@ -644,7 +644,7 @@
   {
     "id": "wheel",
     "sanskrit_name": "Urdhva Dhanurasana",
-    "image_name": "wheel.jpg",
+    "image_name": "wheel.webp",
     "category": "backbend",
     "difficulty": "advanced",
     "sides": false,
@@ -658,7 +658,7 @@
   {
     "id": "wide-legged-forward-fold",
     "sanskrit_name": "Prasarita Padottanasana",
-    "image_name": "wide_legged_forward_fold.jpg",
+    "image_name": "wide-legged-forward-fold.webp",
     "category": "standing",
     "difficulty": "beginner",
     "sides": false,

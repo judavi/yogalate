@@ -11,7 +11,7 @@ export function getPoseById(id: string | undefined | null): Pose | undefined {
 }
 
 export function getPoseImage(pose: Pose): string {
-  return `/posesBasic/${pose.image_name}`;
+  return `/poses/${pose.image_name}`;
 }
 
 export function getRelatedPoses(pose: Pose): Pose[] {

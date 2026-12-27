@@ -238,6 +238,8 @@ watch(
   max-width: 240px;
   aspect-ratio: 1;
   object-fit: contain;
+  background: var(--yogalate-illustration-surface);
+  border-radius: 16px;
 }
 
 .sanskrit-name {

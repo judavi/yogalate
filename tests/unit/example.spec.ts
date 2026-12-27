@@ -9,7 +9,7 @@ describe('yoga pose catalog', () => {
     for (const pose of yogaData) {
       expect(pose.id).toBeTruthy();
       expect(pose.sanskrit_name).toBeTruthy();
-      expect(pose.image_name).toMatch(/\.jpg$/);
+      expect(pose.image_name).toBe(`${pose.id}.webp`);
       expect(pose.category).toBeTruthy();
       expect(pose.difficulty).toBeTruthy();
       expect(typeof pose.sides).toBe('boolean');

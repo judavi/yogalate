@@ -7,7 +7,7 @@ import esPoses from '@/locales/poses/es.json';
 import { POSE_CATEGORIES, POSE_DIFFICULTIES, type Pose } from '@/types/pose';
 
 const poses = yogaData as Pose[];
-const imageDir = path.resolve(__dirname, '../../public/posesBasic');
+const imageDir = path.resolve(__dirname, '../../public/poses');
 
 describe('pose data integrity', () => {
   test('includes reverse warrior and unique slug ids', () => {
@@ -19,6 +19,13 @@ describe('pose data integrity', () => {
   });
 
   test('every pose has required metadata and a matching illustration', () => {
+    const expectedFiles = new Set(poses.map((pose) => pose.image_name));
+    const actualFiles = fs.readdirSync(imageDir).filter((name) => !name.startsWith('.'));
+
+    expect(actualFiles.sort()).toEqual([...expectedFiles].sort());
+    expect(fs.existsSync(path.resolve(__dirname, '../../public/posesBasic'))).toBe(false);
+    expect(fs.existsSync(path.resolve(__dirname, '../../media/posesBasic'))).toBe(false);
+
     for (const pose of poses) {
       expect(pose.id).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
       expect(POSE_CATEGORIES).toContain(pose.category);
@@ -26,6 +33,7 @@ describe('pose data integrity', () => {
       expect(typeof pose.sides).toBe('boolean');
       expect(pose.defaultHoldSeconds).toBeGreaterThan(0);
       expect(pose.related.length).toBeGreaterThan(0);
+      expect(pose.image_name).toBe(`${pose.id}.webp`);
       expect(fs.existsSync(path.join(imageDir, pose.image_name))).toBe(true);
       for (const relatedId of pose.related) {
         expect(poses.some((candidate) => candidate.id === relatedId)).toBe(true);

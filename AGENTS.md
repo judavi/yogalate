@@ -24,7 +24,7 @@ Yogalate (`yogalate`) is a mobile-first yoga pose study app. Learners browse a p
 - **E2E tests:** Cypress
 - **Lint:** ESLint 8 with `eslint-plugin-vue` and `@vue/eslint-config-typescript`
 
-There is no backend. Pose metadata lives in `src/data/yogaData.json`. Localized names, cues, and narrator scripts live in `src/locales/poses/`. Images live in `public/posesBasic/`. Optional narrator clips and music live under `public/audio/`.
+There is no backend. Pose metadata lives in `src/data/yogaData.json`. Localized names, cues, and narrator scripts live in `src/locales/poses/`. Images live in `public/poses/` as `<pose-id>.webp`. Optional narrator clips and music live under `public/audio/`.
 
 ## Repository layout
 
@@ -129,7 +129,7 @@ Do not commit certificates, provisioning profiles, or App Store Connect `.p8` ke
 - Prefer Ionic components (`ion-page`, `ion-content`, `ion-button`, and so on) for screens.
 - Keep route screens in `src/views/` and reusable UI in `src/components/`.
 - Use the `@/` alias for `src/` imports.
-- Load pose metadata from `src/data/yogaData.json` and localized pose copy from `src/locales/poses/`; image paths are `/posesBasic/<image_name>`.
+- Load pose metadata from `src/data/yogaData.json` and localized pose copy from `src/locales/poses/`; image paths are `/poses/<image_name>`.
 - Route pose screens by slug (`/poses/:id`), not array index.
 - Call native APIs through Capacitor plugins (`@capacitor/browser`, haptics, preferences, status bar, and others already in `package.json`).
 - Match existing mobile UX: touch-friendly targets, Ionic CSS variables, and the teal accent used on welcome/study screens (`#2B8A8A`).

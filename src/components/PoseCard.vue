@@ -55,7 +55,7 @@ const goToDetail = async () => {
 }
 
 .image-container {
-  background: var(--ion-card-background, var(--ion-background-color));
+  background: var(--yogalate-illustration-surface);
   border-radius: 20px;
   padding: 12px;
   width: 100%;
@@ -70,6 +70,7 @@ const goToDetail = async () => {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  background: var(--yogalate-illustration-surface);
 }
 
 .pose-name {

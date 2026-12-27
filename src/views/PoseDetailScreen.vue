@@ -126,7 +126,7 @@ const openRelated = async (id: string) => {
 .image-container {
   width: 100%;
   height: 220px;
-  background: var(--yogalate-surface);
+  background: var(--yogalate-illustration-surface);
 }
 
 .pose-illustration {
@@ -134,6 +134,7 @@ const openRelated = async (id: string) => {
   height: 100%;
   object-fit: contain;
   padding: 24px;
+  background: var(--yogalate-illustration-surface);
 }
 
 .pose-names {

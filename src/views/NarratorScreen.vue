@@ -242,7 +242,7 @@ onBeforeUnmount(async () => {
   width: 100%;
   max-height: 160px;
   object-fit: contain;
-  background: var(--yogalate-surface);
+  background: var(--yogalate-illustration-surface);
   border-radius: 20px;
 }
 
